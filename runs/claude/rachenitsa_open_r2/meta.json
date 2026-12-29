@@ -1,0 +1,17 @@
+{
+ "agent": "claude",
+ "style": "rachenitsa",
+ "tier": "open",
+ "rep": 2,
+ "seconds": 715.1,
+ "exit": 0,
+ "cost_usd": 4.2908324,
+ "turns": 9,
+ "models": [
+  "claude-fable-5-2",
+  "claude-haiku-5-5"
+ ],
+ "out_tokens": 69909,
+ "is_error": false,
+ "has_midi": true
+}

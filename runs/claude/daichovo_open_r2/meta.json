@@ -1,0 +1,17 @@
+{
+ "agent": "claude",
+ "style": "daichovo",
+ "tier": "open",
+ "rep": 2,
+ "seconds": 885.3,
+ "exit": 0,
+ "cost_usd": 4.900334599999999,
+ "turns": 12,
+ "models": [
+  "claude-fable-5-2",
+  "claude-haiku-5-5"
+ ],
+ "out_tokens": 79974,
+ "is_error": false,
+ "has_midi": true
+}

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BalkanMIDI-Bench</title>
+<style>
+:root{--s:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink2:#52514e;--mut:#898781;--grid:#e1e0d9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:980px;margin:0 auto;padding:32px 20px 80px}
+h1{font-size:34px;margin:0 0 6px}h2{font-size:23px;margin:52px 0 10px}h3{font-size:18px;margin:26px 0 6px}
+p{margin:8px 0}.lead{font-size:18px;color:var(--ink2);max-width:760px}
+.card{background:var(--s);border:1px solid var(--grid);border-radius:10px;padding:16px 18px;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:7px 4px;text-align:right;border-bottom:1px solid var(--grid);white-space:nowrap}
+th{font-weight:600;color:var(--ink2);font-size:13px}td:first-child,th:first-child{text-align:left}
+tr.anchor td{color:var(--ink2)}.tot{font-weight:700;font-size:16px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px;vertical-align:baseline}
+.sm{font-size:13.5px;color:var(--ink2)}.mut{color:var(--mut)}
+svg{display:block;max-width:100%;height:auto}svg.acc{display:inline-block;vertical-align:middle}
+svg text.ax{font-size:12px;fill:#898781}svg text.lab{font-size:13.5px;fill:#52514e}svg text.b{font-weight:700;fill:#0b0b0b}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13.5px;color:var(--ink2);margin:4px 0 8px}
+.legend svg{display:inline-block;vertical-align:-3px;margin-right:4px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0}
+.kpi{background:var(--s);border:1px solid var(--grid);border-radius:10px;padding:12px 14px}
+.kpi b{display:block;font-size:26px;line-height:1.15}.kpi span{font-size:13px;color:var(--ink2)}
+.run{display:grid;grid-template-columns:150px 250px 1fr;gap:6px 14px;align-items:center;padding:10px 0;border-top:1px solid var(--grid)}
+.run audio{width:250px;height:34px}.chips{font-size:13px;color:var(--ink2)}
+.chip{display:inline-block;border:1px solid var(--grid);border-radius:20px;padding:1px 9px;margin:2px 4px 2px 0;background:#fff}
+.bad{border-color:#d03b3b}
+details{margin-top:4px}summary{cursor:pointer;color:var(--ink2);font-size:13.5px}
+pre{white-space:pre-wrap;font:12.5px/1.45 ui-monospace,Menlo,monospace;background:#f3f2ee;border-radius:8px;padding:10px 12px;margin:6px 0}
+code{font:13px ui-monospace,Menlo,monospace;background:#f3f2ee;padding:1px 5px;border-radius:4px}
+.warn{border-left:4px solid #fab219;padding-left:14px}
+.two{display:grid;grid-template-columns:1fr;gap:0}@media(max-width:760px){.two{grid-template-columns:1fr}.run{grid-template-columns:1fr}}
+.scroll{overflow-x:auto}nav a{margin-right:14px;color:#1c5cab;font-size:14.5px}
+</style></head><body><main>
+
+<h1>BalkanMIDI-Bench</h1>
+<p class="lead">Бенчмарк для кодовых агентов: насколько хорошо агент сочиняет балканскую народную музыку в виде MIDI. Восемь танцевальных и песенных жанров, шесть автоматических метрик, корпус настоящих мелодий как эталон.</p>
+<nav><a href="#results">Результаты</a><a href="#listen">Послушать</a><a href="#metrics">Метрики</a><a href="#validity">Проверка метрик</a><a href="#data">Данные</a><a href="#limits">Ограничения</a><a href="listen.html">Слепое прослушивание →</a></nav>
+
+<div class="kpis">
+  <div class="kpi"><b>8 × 2</b><span>жанров × режимов задания</span></div>
+  <div class="kpi"><b>{{ n_runs }}</b><span>запусков агентов (повторов на задание: {{ reps }})</span></div>
+  <div class="kpi"><b>{{ summ.n_refs.balkan }} + {{ summ.n_refs.control }}</b><span>балканских и контрольных мелодий в корпусе</span></div>
+  <div class="kpi"><b>{{ '%.2f'|format(summ.style_model.auc) }}</b><span>AUC стилевой модели на отложенных мелодиях</span></div>
+</div>
+
+{% if missing %}<div class="card warn"><b>Статус.</b> Посчитан{{ '' if n_agents == 1 else 'ы' }} {{ n_agents }} агент{{ '' if n_agents == 1 else 'а' }} из трёх. Для {{ missing|join(' и ') }} нужны ключи доступа; запуск — одна команда (см. <a href="#data">воспроизведение</a>), таблицы и графики пересоберутся сами.</div>{% endif %}
+
+<h2 id="results">Результаты</h2>
+<p>Каждая ось — от 0 до 100, итог — взвешенное среднее. Три нижние строки — якоря, прогнанные через тот же код: они показывают, где у шкалы пол и где настоящая музыка.</p>
+<div class="card scroll"><table>
+<tr><th>Участник</th><th>Итог</th><th>95% ДИ</th>{% for a in AXES %}<th>{{ a }}<br><span class="mut">{{ weights[loop.index0] }}%</span></th>{% endfor %}<th>n</th><th>Мин</th><th>$</th></tr>
+{% for b in board %}<tr class="{{ 'anchor' if b.anchor }}"><td><span class="dot" style="background:{{ b.color }}"></span>{{ b.label }}{% if b.model %}<br><span class="sm mut">{{ b.model }}</span>{% endif %}</td>
+<td class="tot">{{ '%.0f'|format(b.total) }}</td><td class="sm">{% if b.ci %}{{ '%.0f–%.0f'|format(b.ci[0], b.ci[1]) }}{% else %}—{% endif %}</td>
+{% for v in b.axes %}<td>{{ '%.0f'|format(v) }}</td>{% endfor %}<td>{{ b.n }}</td><td>{{ '%.1f'|format(b.minutes) if b.minutes else '—' }}</td><td>{{ '%.2f'|format(b.cost) if b.cost else '—' }}</td></tr>
+{% endfor %}</table>
+<p class="sm">n — число запусков, «Мин» и «$» — среднее время и стоимость одного запуска. ДИ — бутстреп по заданиям. Настоящие мелодии — одноголосные транскрипции без аккомпанемента, поэтому у них низкие «Контракт» и «Состав»; сравнивать их с агентами стоит по осям «Ритм», «Лад», «Стиль», «Правдоподобие».</p></div>
+
+<div class="card"><div class="legend">{% for name, label, color, shape in entities %}<span><svg width="16" height="16">{{ marker(shape, 8, 8, color, label) }}</svg>{{ label }}</span>{% endfor %}</div>
+{{ strip }}</div>
+
+<h3>По жанрам</h3>
+<p>«Открытое» задание называет только жанр: агент сам должен знать размер, группировку долей, лад и состав. «По спецификации» всё это задано, проверяется точность исполнения.</p>
+<div class="card scroll"><table>
+<tr><th>Жанр</th>{% for a, t in cols %}<th>{{ a }}<br><span class="mut">{{ t }}</span></th>{% endfor %}<th>Настоящие<br><span class="mut">мелодии</span></th></tr>
+{% for r in grid %}<tr><td>{{ r.name }}</td>{% for v, st in r.cells %}<td {{ st }}>{{ '%.0f'|format(100 * v) if v == v else '—' }}</td>{% endfor %}<td class="mut">{{ '%.0f'|format(100 * r.real) if r.real == r.real else '—' }}</td></tr>{% endfor %}
+</table></div>
+
+<h2 id="listen">Послушать</h2>
+<p>Все пьесы отрендерены одним SoundFont (GeneralUser GS). Синие столбики — где в такте лежат акценты: тёмные доли должны быть выше светлых, если группировка слышна. Исходные MIDI лежат рядом с отчётом.</p>
+{% for g in gallery %}<div class="card"><h3 style="margin-top:0">{{ g.name }} <span class="mut sm">{{ g.en }}</span></h3>
+<p class="sm">Скрытый эталон: {{ g.hidden }}. Спецификация: {{ g.spec }}.</p>
+{% if g.real %}<div class="run"><div><span class="dot" style="background:#52514e"></span><b>Настоящая мелодия</b><br><span class="sm mut">{{ g.real.title }}</span></div>
+<audio controls preload="none" src="{{ g.real.ogg }}"></audio><div class="chips">{{ g.real.acc }} <span class="chip">P(Balkan) {{ '%.2f'|format(g.real.pbalkan) }}</span><span class="chip">мелодия без аккомпанемента, тембр условный</span></div></div>{% endif %}
+{% for r in g.rows %}<div class="run"><div><span class="dot" style="background:{{ r.color }}"></span><b>{{ r.agent }}</b><br><span class="sm mut">{{ r.tier }}, №{{ r.rep }}</span></div>
+{% if r.error %}<div class="sm">файл не получен</div><div class="chips"><span class="chip bad">{{ r.error }}</span></div>{% else %}
+<audio controls preload="none" src="{{ r.ogg }}"></audio>
+<div class="chips">{{ r.acc }} <span class="chip"><b>{{ '%.0f'|format(r.total) }}</b> балл</span><span class="chip">{{ r.sig }}, ♩ = {{ '%.0f'|format(r.bpm) }}</span><span class="chip {{ '' if r.ok else 'bad' }}">слышно {{ r.best }}</span><span class="chip">{{ r.mode }}</span><span class="chip">{{ r.lead }}</span><span class="chip">P(Balkan) {{ '%.2f'|format(r.pbalkan) }}</span>
+<details><summary>оси, заметки агента, <a href="{{ r.mid }}">MIDI</a></summary><p class="sm">{% for a in AXES %}{{ a }} {{ '%.0f'|format(r.axes[loop.index0]) }}{{ ' · ' if not loop.last }}{% endfor %}</p><pre>{{ r.notes }}</pre></details></div>{% endif %}</div>{% endfor %}
+</div>{% endfor %}
+
+<h2 id="metrics">Метрики</h2>
+<p>Балканская музыка удобна тем, что её приметы можно измерить: несимметричные размеры с группировкой долей по 2 и 3, лады с увеличенной секундой, узкий диапазон и поступенное движение, бурдон, набор инструментов. Метрики устроены вокруг этих примет.</p>
+<div class="card scroll"><table>
+<tr><th>Ось</th><th>Вес</th><th style="text-align:left">Что измеряет</th></tr>
+<tr><td>Контракт</td><td>10%</td><td style="text-align:left;white-space:normal">Файл читается; мелодия на дорожке <code>Melody</code>; размер и темп записаны в начале; 45–75 с и не меньше 24 тактов; есть <code>notes.md</code>. Доля выполненных пунктов.</td></tr>
+<tr><td>Ритм</td><td>25%</td><td style="text-align:left;white-space:normal">Размер из допустимых для жанра (30%), группировка долей (50%), темп в диапазоне жанра или ±8% от заданного (20%). Группировка: по всем нотам строится профиль акцентов по долям такта (громкость, длительность, низкие барабаны) и коррелируется с шаблоном «начала групп». Полный балл, если нужная группировка (например 2+2+3) подходит лучше любого другого разбиения такта на двойки и тройки.</td></tr>
+<tr><td>Лад</td><td>15%</td><td style="text-align:left;white-space:normal">Доля времени мелодии в звуках лада (60% → 0, 90% → 1) и доля ступеней лада, которые реально звучат. По спецификации: заданные тоника и лад, плюс окончание на тонике. В открытом задании: лучший из ладов, принятых в жанре (хиджаз, фригийский, эолийский, дорийский и др.).</td></tr>
+<tr><td>Состав</td><td>10%</td><td style="text-align:left;white-space:normal">Ведущий инструмент из народного набора жанра (или заданный), ударные на 10-м канале там, где они положены, бурдон или аккомпанемент.</td></tr>
+<tr><td>Стиль</td><td>25%</td><td style="text-align:left;white-space:normal">P(Balkan): логистическая регрессия, обученная отличать {{ summ.n_refs.balkan }} балканских мелодий от {{ summ.n_refs.control }} западноевропейских. Признаки не зависят от тональности, темпа и записанного размера: гистограмма интервалов, отношения длительностей, ступени относительно финального тона, увеличенные секунды, диапазон, повторяемость тактов. Перед этим из мелодии убираются форшлаги и трели.</td></tr>
+<tr><td>Правдоподобие (Правдоп.)</td><td>15%</td><td style="text-align:left;white-space:normal">Восемь описательных статистик мелодии (диапазон, средний интервал, доля поступенного движения, повторов, скачков, плотность нот, энтропия звукоряда, повтор тактов) должны попадать в интервал 5–95% балканского корпуса; плюс наличие орнаментики (2–50% коротких нот).</td></tr>
+</table></div>
+<p class="sm">Дополнительно считаются время и стоимость запуска и разнообразие: среднее косинусное сходство биграмм интервалов между пьесами одного агента {% for k, v in sim %}{{ '(' if loop.first }}{{ k }}: {{ '%.2f'|format(v) }}{{ '; ' if not loop.last else ').' }}{% endfor %} Чем ближе к 1, тем больше агент повторяет сам себя.</p>
+
+<h2 id="validity">Проверка самих метрик</h2>
+<div class="two">
+<div class="card"><h3 style="margin-top:0">Стилевая модель</h3>
+<p class="sm">Вероятность «балканская» для мелодий корпуса, которых модель не видела (5 фолдов, варианты одной мелодии в разных тональностях не разносятся по фолдам). AUC = {{ '%.2f'|format(summ.style_model.auc) }}. Точки внизу — пьесы агентов.</p>
+{{ hist }}</div>
+<div class="card"><h3 style="margin-top:0">Детектор группировки</h3>
+<p class="sm">На настоящих мелодиях с известным типом танца: как часто правильная группировка выигрывает у всех альтернатив. Используется только мелодия, без ударных.</p>
+<table><tr><th>Танец</th><th>Группировка</th><th>Мелодий</th><th>Угадано</th></tr>
+{% for v in val %}<tr><td>{{ v.name }}</td><td>{{ v.grouping }}</td><td>{{ v.n }}</td><td>{{ '%.0f%%'|format(100 * v.acc) }}</td></tr>{% endfor %}</table>
+<p class="sm">Для дайчово и пайдушко в корпусе слишком мало примеров, чтобы судить о точности.</p></div>
+</div>
+<p>Якоря в таблице результатов — третья проверка: случайные ноты, выполняющие формальный контракт, получают около {{ '%.0f'|format(board[-1].total) }} баллов, западноевропейский фольклор около {{ '%.0f'|format(board[-2].total) }}, настоящие балканские мелодии {{ '%.0f'|format(board[-3].total) }} (и это без аккомпанемента).</p>
+
+<h2 id="data">Данные и воспроизведение</h2>
+<p><b>Корпус.</b> ABC-транскрипции из коллекции Джона Чемберса (trillian.mit.edu/~jc/music/abc): папки Bulgaria, Macedonia, Serbia, Greece, Romania, Croatia, Albania, Balkan, lesnoto против Ireland, Scotland, England, France, Germany, Italy, Denmark. Один транскрибер и один формат с обеих сторон, чтобы модель не училась на манере записи. Транспонированные копии удалены, аккорды вырезаны, конвертация через abc2midi.</p>
+<p><b>Задания.</b> Ръченица 7/8 (2+2+3), лесното 7/8 (3+2+2), копаница 11/16 (2+2+3+2+2), дайчово 9/8 (2+2+2+3), пайдушко 5/8 (2+3), чочек 4/4 (3+3+2), коло 2/4, севдалинка. Каждый жанр в двух режимах, независимых запусков на задание: {{ reps }}. Агент работает в пустой папке, с одинаковым Python (mido, pretty_midi, numpy) и лимитом 15 минут.</p>
+<details><summary>Пример открытого задания</summary><pre>{{ prompt_open }}</pre></details>
+<details><summary>Пример задания по спецификации</summary><pre>{{ prompt_spec }}</pre></details>
+<pre>python bmb/fetch_refs.py data/refs third_party/abcmidi/abc2midi   # корпус
+python bmb/run_agents.py --agents claude codex hermes --reps 2     # запуски (готовые пропускаются)
+python bmb/score.py                                                 # метрики -> results/
+python bmb/report.py                                                # этот отчёт + аудио</pre>
+
+<h2 id="limits">Ограничения</h2>
+<ul>
+<li>Метрики символьные. Они проверяют приметы стиля, а не то, хороша ли музыка на слух. Для этого есть <a href="listen.html">страница слепого прослушивания</a>: клипы перемешаны и обезличены, оценки выгружаются в JSON.</li>
+<li>Корпус — западные транскрипции для танцевальных групп: без орнаментики, микротонов и тембра. Севдалинки и чочека в нём почти нет, для них якорь «настоящие мелодии» не посчитан.</li>
+<li>Ось «Лад» в открытом задании не отличает балканскую мелодию от любой диатонической; эту разницу ловит ось «Стиль».</li>
+<li>Сильный агент близок к потолку по формальным осям. Различать агентов должны «Стиль», «Правдоподобие» и прослушивание; при равных баллах смотреть на время и стоимость.</li>
+<li>Повторов на задание всего {{ reps }}, для узких интервалов этого мало; запускалка докидывает повторы без пересчёта готовых.</li>
+</ul>
+</main></body></html>

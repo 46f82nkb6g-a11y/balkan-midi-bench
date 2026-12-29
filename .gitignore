@@ -1,0 +1,7 @@
+.venv/
+third_party/
+__pycache__/
+assets/*.sf2
+data/refs/abc/
+agent.log
+runs/claude_run.log

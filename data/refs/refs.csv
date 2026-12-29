@@ -1,0 +1,940 @@
+file,label,country,tune,title,meter,key,rhythm,folder
+mid/balkan/Albania__AlbanianNo1.mid,balkan,Albania,albanianno1,Albanian #1    [G],5/8,G,,Albania
+mid/balkan/Balkan__AdasKujawiak.mid,balkan,Balkan,adaskujawiak,Ada's Kujawiak (#1)    [Am/A],3/4,Am,Kujawiak,Balkan
+mid/balkan/Balkan__AdjonAzIsten.mid,balkan,Balkan,adjonazisten,Adjon az Isten    [Dm],4/4,Ddor,,Balkan
+mid/balkan/Balkan__Alunelul.mid,balkan,Balkan,alunelul,Alunelul  [F],1/2,F,,Balkan
+mid/balkan/Balkan__BavnoOro.mid,balkan,Balkan,bavnooro,Bavno Oro   [Dm],7/8,Dm,,Balkan
+mid/balkan/Balkan__BelaRada.mid,balkan,Balkan,belarada,Bela Rada,2/4,G,,Balkan
+mid/balkan/Balkan__Belasicko.mid,balkan,Balkan,belasicko,Belasi\vcko Oro,4/4,C,,Balkan
+mid/balkan/Balkan__Bicak1.mid,balkan,Balkan,bicak1,Bi\vcak,14/16,F,,Balkan
+mid/balkan/Balkan__Biserka.mid,balkan,Balkan,biserka,Biserka,3/8,Gm,,Balkan
+mid/balkan/Balkan__BolenLeziMladStojan.mid,balkan,Balkan,bolenlezimladstojan,Bolen le\vzi mlad Stojan    [Bb],7/8,Bb,lesnoto,Balkan
+mid/balkan/Balkan__Bucimis_CFO.mid,balkan,Balkan,bucimis_cfo,Bu\vcimi\vs   #1,8+7/8,ADor,,Balkan
+mid/balkan/Balkan__Buvcansko.mid,balkan,Balkan,buvcansko,Buv\vcansko   [Em],4/4,EDorian,,Balkan
+mid/balkan/Balkan__Cacak.mid,balkan,Balkan,cacak,\vCa\vcak,2/4,Dm,,Balkan
+mid/balkan/Balkan__Chereshna.mid,balkan,Balkan,chereshna,\vCere\vsna,2/4,D,,Balkan
+mid/balkan/Balkan__Cherkessiya.mid,balkan,Balkan,cherkessiya,Cherkessiya,4/4,G,,Balkan
+mid/balkan/Balkan__Chetvorno.mid,balkan,Balkan,chetvorno,\vCetvorno \vSopsko Horo,7/8,G,,Balkan
+mid/balkan/Balkan__Chetvorno2.mid,balkan,Balkan,chetvorno2,\vCetvorno Horo,7/16,Am,,Balkan
+mid/balkan/Balkan__CiroKolo.mid,balkan,Balkan,cirokolo,\'Ciro Kolo,2/4,G,,Balkan
+mid/balkan/Balkan__Cocek_Ekremov.mid,balkan,Balkan,cocek_ekremov,Ekremov \vco\vcek,7/8,Dphr^F,Cocek,Balkan
+mid/balkan/Balkan__DajMiDaj.mid,balkan,Balkan,dajmidaj,Daj mi daj  [C],3/4,C,waltz,Balkan
+mid/balkan/Balkan__Devetorka1.mid,balkan,Balkan,devetorka1,Devetorka: Tri godini,(2.2.2.3)/8,C,,Balkan
+mid/balkan/Balkan__Devetorka2.mid,balkan,Balkan,devetorka2,Devetorka: Samokovsko Horo,9/8,G=B_e_A,,Balkan
+mid/balkan/Balkan__Devetorka3.mid,balkan,Balkan,devetorka3,Devetorka,9/8,Gm,,Balkan
+mid/balkan/Balkan__DevojceDevojce.mid,balkan,Balkan,devojcedevojce,"Devojce, devojce",9/8,Ddor,,Balkan
+mid/balkan/Balkan__Divcibarsko.mid,balkan,Balkan,divcibarsko,Div\vcibarsko,4/4,F,,Balkan
+mid/balkan/Balkan__Djurdjevica.mid,balkan,Balkan,djurdjevica,Djurdjevica,2/4,C,,Balkan
+mid/balkan/Balkan__DobrudjanskaReka.mid,balkan,Balkan,dobrudjanskareka,Dobrudjanska R\ueka,2/4,D,,Balkan
+mid/balkan/Balkan__ErskoKolo.mid,balkan,Balkan,erskokolo,Ersko Kolo  [D],2/4,D,,Balkan
+mid/balkan/Balkan__FatisheKolo.mid,balkan,Balkan,fatishekolo,Fati\^se Kolo,9/16,F,,Balkan
+mid/balkan/Balkan__Gankino1.mid,balkan,Balkan,gankino1,Gankino,11/16,C,"kopanica, gankino",Balkan
+mid/balkan/Balkan__GergebunarskoHoro.mid,balkan,Balkan,gergebunarskohoro,Gergebunarsko Horo,6/8,DMix,pravo,Balkan
+mid/balkan/Balkan__Gilansko_Dm.mid,balkan,Balkan,gilansko,Gilansko,4/4,D=B_e,,Balkan
+mid/balkan/Balkan__GiushevskaRachenica_A.mid,balkan,Balkan,giushevskarachenica,Giu\vsevska R\ua\vcenica,7/16,A_B_e^c,rachenica,Balkan
+mid/balkan/Balkan__HasapikoGrigoro.mid,balkan,Balkan,hasapikogrigoro,Hasapiko Grigoro   [Am],4/4,Am,,Balkan
+mid/balkan/Balkan__Hasapikos1.mid,balkan,Balkan,hasapikos1,Hasapikos Horos,2/4,Gm,,Balkan
+mid/balkan/Balkan__Hasapikos3.mid,balkan,Balkan,hasapikos3,Pera stous pera kabous    [Am],2/4,Am,"fast hasapikos, hora",Balkan
+mid/balkan/Balkan__HomorodiKortanc.mid,balkan,Balkan,homorodikortanc,"H\""om\""or\""odi K\""ort\'anc",4/4,Gm,,Balkan
+mid/balkan/Balkan__HoraFetelor_AJ.mid,balkan,Balkan,horafetelor_aj,Hora Fetelor,6/8,G,,Balkan
+mid/balkan/Balkan__HoraFetelor_SS.mid,balkan,Balkan,horafetelor_ss,Hora Fetelor,2/4,Gm,,Balkan
+mid/balkan/Balkan__HoraFetelor_TP.mid,balkan,Balkan,horafetelor_tp,Hora Fetelor,4/4,G,,Balkan
+mid/balkan/Balkan__HoraPeGheatsa.mid,balkan,Balkan,horapegheatsa,"Hora Pe Ghea\,ta",2/4,Em,,Balkan
+mid/balkan/Balkan__Hora_Mare_CFO.mid,balkan,Balkan,hora_mare_cfo,Hora Mare     [Am/Dm],2/4,Am,,Balkan
+mid/balkan/Balkan__Invirtita_1.mid,balkan,Balkan,invirtita_1,Invirtita,7/8,Am,,Balkan
+mid/balkan/Balkan__Itele.mid,balkan,Balkan,itele,"I\,tele    (C)",2/4,C,,Balkan
+mid/balkan/Balkan__Ivanica.mid,balkan,Balkan,ivanica,Ivanica    [C],7/8,C,lesnoto,Balkan
+mid/balkan/Balkan__IzDoluIde.mid,balkan,Balkan,izdoluide,Iz dolu ide  [C],7/8,C,lesnoto,Balkan
+mid/balkan/Balkan__JambolskoPaj.mid,balkan,Balkan,jambolskopaj,Jambolsko Pajdu\vsko,5/8,Dm,pajdushko,Balkan
+mid/balkan/Balkan__JocBatranescDeLaNiculitel.mid,balkan,Balkan,jocbatranescdelaniculitel,Joc Batranesc de la Niculitel,4/4,Am,,Balkan
+mid/balkan/Balkan__JovanoJovanke_D.mid,balkan,Balkan,jovanojovanke,"Jovano, Jovanke",7/8,Dphr^F,lesnoto,Balkan
+mid/balkan/Balkan__KOP_Pazardzhijska.mid,balkan,Balkan,kop_pazardzhijska,Pasard\vzijska Kopanica,11/16,Amix,kopanica,Balkan
+mid/balkan/Balkan__Koftos.mid,balkan,Balkan,koftos,Koftos  [Em],C,Em,,Balkan
+mid/balkan/Balkan__KoloFrRipanj.mid,balkan,Balkan,kolofrripanj,Kolo from Ripanj   [C],2/4,C,,Balkan
+mid/balkan/Balkan__KrivoHoro1.mid,balkan,Balkan,krivohoro1,Krivo Horo,11/16,C,kopanica,Balkan
+mid/balkan/Balkan__KrivoHoro2.mid,balkan,Balkan,krivohoro2,Krivo Horo,11/16,A^c^f_B,kopanica,Balkan
+mid/balkan/Balkan__LegnalaDana.mid,balkan,Balkan,legnaladana,Legnala Dana,7/8,C,,Balkan
+mid/balkan/Balkan__Les_Ivanica.mid,balkan,Balkan,les_ivanica,Ivanica    [C],7/8,C,lesnoto,Balkan
+mid/balkan/Balkan__Les_JovanoJovanke_Gm.mid,balkan,Balkan,les_jovanojovanke,"Jovano, Jovanke",7/8,Gm,lesnoto,Balkan
+mid/balkan/Balkan__Les_ShanoDusho.mid,balkan,Balkan,les_shanodusho,\vSano Du\vso  [C],7/8,C,lesnoto,Balkan
+mid/balkan/Balkan__Les_ZasvirilStojan.mid,balkan,Balkan,les_zasvirilstojan,Zasviril Stojan,7/8,Dm,lesnoto,Balkan
+mid/balkan/Balkan__LudoKopano.mid,balkan,Balkan,ludokopano,Ludo Kopano,11/16,Am,,Balkan
+mid/balkan/Balkan__LyavoHoro.mid,balkan,Balkan,lyavohoro,Lyavo horo,9/8,C,,Balkan
+mid/balkan/Balkan__Makazice.mid,balkan,Balkan,makazice,Makazice,2/4,G,,Balkan
+mid/balkan/Balkan__MakaziceBelaRada.mid,balkan,Balkan,makazicebelarada,Makazice,2/4,G,,Balkan
+mid/balkan/Balkan__MichaelsCsardas.mid,balkan,Balkan,michaelscsardas,Michael's Cs\'ard\'as,4/4,D,csardas,Balkan
+mid/balkan/Balkan__MilanovoKolo.mid,balkan,Balkan,milanovokolo,Milanovo Kolo,2/4,D,,Balkan
+mid/balkan/Balkan__Misirlou_hjz.mid,balkan,Balkan,misirlou_hjz,Misirlou,4/4,D^c^f_B_e,,Balkan
+mid/balkan/Balkan__Misirlou_min.mid,balkan,Balkan,misirlou_min,Misirlou,4/4,Gm,,Balkan
+mid/balkan/Balkan__NedaGrivne.mid,balkan,Balkan,nedagrivne,Neda Grivne  [G],2/4,G,,Balkan
+mid/balkan/Balkan__NovoselskoKop.mid,balkan,Balkan,novoselskokop,Novoselsko Kopanica,11/16,DDor,kopanica,Balkan
+mid/balkan/Balkan__Pajdushko1.mid,balkan,Balkan,pajdushko1,Pajdu\vsko #1   [C],5/8,C,Pajdushko,Balkan
+mid/balkan/Balkan__Pandalash.mid,balkan,Balkan,pandalash,Pandala\vs,7/8,DMix,,Balkan
+mid/balkan/Balkan__PasardzhijskaKop.mid,balkan,Balkan,pasardzhijskakop,Pasard\vzijska Kopanica,11/16,Gmix,kopanica,Balkan
+mid/balkan/Balkan__PleskovacKolo.mid,balkan,Balkan,pleskovackolo,"Pleskova\'c kolo   [D,G]",2/4,D,,Balkan
+mid/balkan/Balkan__PravoHoro3.mid,balkan,Balkan,pravohoro3,Pravo Horo,6/16,Bm,pravo,Balkan
+mid/balkan/Balkan__Pravo_SvaNokLeNado.mid,balkan,Balkan,pravo_svanoklenado,"Sva Nok le, Nado [F]",4/4,F,slow pravo,Balkan
+mid/balkan/Balkan__Promoroaca.mid,balkan,Balkan,promoroaca,Promoroaca,4/4,Am,,Balkan
+mid/balkan/Balkan__Raca.mid,balkan,Balkan,raca,Raca,C,DLydian,,Balkan
+mid/balkan/Balkan__Rach_1.mid,balkan,Balkan,rach_1,R\^a\^cenica,7/8,G,,Balkan
+mid/balkan/Balkan__RachenicaForThree.mid,balkan,Balkan,rachenicaforthree,R\ua\vcenica for Three  [F],7/8,F,,Balkan
+mid/balkan/Balkan__RadiLe.mid,balkan,Balkan,radile,Radi le,13+9/16,Dm,,Balkan
+mid/balkan/Balkan__RadomirskoHoro.mid,balkan,Balkan,radomirskohoro,Radomirsko Horo,C|,Bb,,Balkan
+mid/balkan/Balkan__Rezijanka.mid,balkan,Balkan,rezijanka,Rezijanka,2/4,D,,Balkan
+mid/balkan/Balkan__RokokoKolo.mid,balkan,Balkan,rokokokolo,Rokoko Kolo,C|,C,,Balkan
+mid/balkan/Balkan__Rustemul.mid,balkan,Balkan,rustemul,Rustemul,6/8,Em,,Balkan
+mid/balkan/Balkan__Ruzmarin.mid,balkan,Balkan,ruzmarin,Ruzmarin,2/4,G,,Balkan
+mid/balkan/Balkan__Samiotissa.mid,balkan,Balkan,samiotissa,Kalamatian\'os: Samiotissa,7/8,G,kalamatianos,Balkan
+mid/balkan/Balkan__SashinoKolo.mid,balkan,Balkan,sashinokolo,Sa\vsino Kolo,6/16,D_B^f^c,kolo,Balkan
+mid/balkan/Balkan__SavilaSeBelaLoza_23.mid,balkan,Balkan,savilasebelaloza_23,Savila se bela loza,2/4,G,,Balkan
+mid/balkan/Balkan__SavilaSeBelaLoza_A.mid,balkan,Balkan,savilasebelaloza,Savila se bela loza,2/4,A,,Balkan
+mid/balkan/Balkan__SediDonka.mid,balkan,Balkan,sedidonka,Sedi Donka    [C],7.7.11/16,C,SQQ.SQQ.QQSQQ,Balkan
+mid/balkan/Balkan__SevdinoOro.mid,balkan,Balkan,sevdinooro,Sevdino Oro,7/8,Dmix,,Balkan
+mid/balkan/Balkan__ShanoDusho.mid,balkan,Balkan,shanodusho,\vSano Du\vso  [C],7/8,C,lesnoto,Balkan
+mid/balkan/Balkan__ShanoDushoW.mid,balkan,Balkan,shanodushow,\vSano Du\vso  [C],3/4,C,waltz,Balkan
+mid/balkan/Balkan__ShanoDusho_WL.mid,balkan,Balkan,shanodusho_wl,\vSano Du\vso  [C],3/4,C,waltz,Balkan
+mid/balkan/Balkan__Shestorka.mid,balkan,Balkan,shestorka,\vSestorka,4/4,A,,Balkan
+mid/balkan/Balkan__Shetnja.mid,balkan,Balkan,shetnja,\vSetnja   [F->C->G],2/4,F,,Balkan
+mid/balkan/Balkan__Silovacko.mid,balkan,Balkan,silovacko,\vSilova\vcko,2/4,Dm,kolo,Balkan
+mid/balkan/Balkan__SlavejMiPeje.mid,balkan,Balkan,slavejmipeje,Slavej mi peje,2/4,ADorian,,Balkan
+mid/balkan/Balkan__Slavjanka.mid,balkan,Balkan,slavjanka,Slavjanka,2/4,C,,Balkan
+mid/balkan/Balkan__SomogyiKarikazo.mid,balkan,Balkan,somogyikarikazo,Somogyi Karik\'azo,2/2,Em,,Balkan
+mid/balkan/Balkan__StarceskaRac.mid,balkan,Balkan,starceskarac,Star\vceska R\ua\vcenica,7/16,G,,Balkan
+mid/balkan/Balkan__SvaNokLeNado.mid,balkan,Balkan,svanoklenado,"Sva Nok le, Nado [F]",4/4,F,slow pravo,Balkan
+mid/balkan/Balkan__SyrtosKritikos1.mid,balkan,Balkan,syrtoskritikos1,Syrtos Kritikos [Am],4/4,Ador,syrtos,Balkan
+mid/balkan/Balkan__SyrtosPsaropoula.mid,balkan,Balkan,syrtospsaropoula,Syrtos: Psaropoula,2/4,C,syrtos,Balkan
+mid/balkan/Balkan__SyrtosPsaropoula2.mid,balkan,Balkan,syrtospsaropoula2,Syrtos: Psaropoula,2/4,C,syrtos,Balkan
+mid/balkan/Balkan__SyrtosSimiotises.mid,balkan,Balkan,syrtossimiotises,Syrt\'os - Simi\'otises  [Dm],4/4,Dm,syrtos,Balkan
+mid/balkan/Balkan__TravaTrava1.mid,balkan,Balkan,travatrava1,Trava Trava,C,C,Hasapikos,Balkan
+mid/balkan/Balkan__TravaTrava2.mid,balkan,Balkan,travatrava2,Trava Trava  [G],C,G,Hasapikos,Balkan
+mid/balkan/Balkan__Trilisestile.mid,balkan,Balkan,trilisestile,Trilisestile,4/4,A,,Balkan
+mid/balkan/Balkan__TritiPuti.mid,balkan,Balkan,tritiputi,Triti Puti 1,C|,A,,Balkan
+mid/balkan/Balkan__TsarinaDeLaAbrud.mid,balkan,Balkan,tsarinadelaabrud,"\,Tarina de la Abrud [D]",2/4,D,,Balkan
+mid/balkan/Balkan__TuginataPustaDaOstane.mid,balkan,Balkan,tuginatapustadaostane,Tuginata pusta da ostane,7/8,G,lesnoto,Balkan
+mid/balkan/Balkan__TuropoljskiDrmes_A.mid,balkan,Balkan,turopoljskidrmes,Turopoljski Drme\vs  [A],2/4,A,,Balkan
+mid/balkan/Balkan__USest1.mid,balkan,Balkan,usest1,U \vsest,C|,C,,Balkan
+mid/balkan/Balkan__USest2.mid,balkan,Balkan,usest2,U Sest,C|,C,,Balkan
+mid/balkan/Balkan__UzickaCarlama.mid,balkan,Balkan,uzickacarlama,U\vzi\vcka \vCarlama,2/4,Am,,Balkan
+mid/balkan/Balkan__VariHasapikos2.mid,balkan,Balkan,varihasapikos2,Varis Hasapikos II,4/4,Am,hasapikos,Balkan
+mid/balkan/Balkan__VarnenskoHoro.mid,balkan,Balkan,varnenskohoro,Varnensko horo,9/16,Bm,,Balkan
+mid/balkan/Balkan__Waltz_ShanoDushoW.mid,balkan,Balkan,waltz_shanodushow,\vSano Du\vso  [C],3/4,C,waltz,Balkan
+mid/balkan/Balkan__Watermans.mid,balkan,Balkan,watermans,Waterman's,7/8,Em,,Balkan
+mid/balkan/Balkan__Yerakina.mid,balkan,Balkan,yerakina,Yerakina,7/8,C,kalamatianos,Balkan
+mid/balkan/Balkan__ZaPojas.mid,balkan,Balkan,zapojas,Za Pojas,6/16,Ador,,Balkan
+mid/balkan/Balkan__ZaplanskiCacak.mid,balkan,Balkan,zaplanskicacak,Zaplanski \vCa\vcak,2/4,GMix,,Balkan
+mid/balkan/Balkan__ZapletKolo_1.mid,balkan,Balkan,zapletkolo_1,Zaplet Kolo,2/4,D,,Balkan
+mid/balkan/Balkan__ZapletKolo_2.mid,balkan,Balkan,zapletkolo_2,Zaplet Kolo,none,none,,Balkan
+mid/balkan/Balkan__ZasvirilStojan.mid,balkan,Balkan,zasvirilstojan,Zasviril Stojan,7/8,Dm,lesnoto,Balkan
+mid/balkan/Balkan__ZemerAtik_Am.mid,balkan,Balkan,zemeratik,Zemer Atik,4/4,Am,,Balkan
+mid/balkan/Balkan__ZhalnaMajka.mid,balkan,Balkan,zhalnamajka,\vZalna Majka,7/8,F,lesnoto,Balkan
+mid/balkan/Balkan_lesnoto__Les_BolenLezhi.mid,balkan,Balkan,les_bolenlezhi,Bolen le\vzi mlad Stojan,7/8,Bb,lesnoto,Balkan_lesnoto
+mid/balkan/Balkan_lesnoto__Les_DalekoSam.mid,balkan,Balkan,les_dalekosam,"Daleko sam ja, daleko si ti",7/8,D,,Balkan_lesnoto
+mid/balkan/Balkan_lesnoto__Les_ElenoKerko.mid,balkan,Balkan,les_elenokerko,"Lesnoto: Eleno kerko   [Am,C]",7/8,Am,lesnoto,Balkan_lesnoto
+mid/balkan/Balkan_lesnoto__Les_IzDolu.mid,balkan,Balkan,les_izdolu,Iz dolu ide  [C],7/8,C,lesnoto,Balkan_lesnoto
+mid/balkan/Balkan_lesnoto__Les_LegnalaDana.mid,balkan,Balkan,les_legnaladana,Legnala Dana,7/8,C,,Balkan_lesnoto
+mid/balkan/Balkan_lesnoto__Les_ProkletaDaJeAustralija.mid,balkan,Balkan,les_prokletadajeaustralija,Prokleta da je Australija,7/8,F,lesnoto,Balkan_lesnoto
+mid/balkan/Balkan_lesnoto__Les_TuginataPusta.mid,balkan,Balkan,les_tuginatapusta,Tuginata pusta da ostane,7/8,G,lesnoto,Balkan_lesnoto
+mid/balkan/Balkan_lesnoto__Les_ZhalnaMajka.mid,balkan,Balkan,les_zhalnamajka,\vZalna Majka,7/8,F,lesnoto,Balkan_lesnoto
+mid/balkan/Balkan_lesnoto__ZhalnaMajka_F_w.mid,balkan,Balkan,zhalnamajka_f_w,\vZalna Majka,7/8,F,lesnoto,Balkan_lesnoto
+mid/balkan/Balkan_lesnoto__ZhalnaMajka_G_w.mid,balkan,Balkan,zhalnamajka_g_w,\vZalna Majka,7/8,G,lesnoto,Balkan_lesnoto
+mid/balkan/Balkan_misc__Krivo_Ihtimansko_horo-Dm-24-4.mid,balkan,Balkan,krivo_ihtimansko_horo-dm-24-4,Krivo Ihtimansko horo    [Dm],8/16,Dm,,Balkan_misc
+mid/balkan/Balkan_misc__Krivo_Ihtimansko_horo-Em-24-4.mid,balkan,Balkan,krivo_ihtimansko_horo-em-24-4,Krivo Ihtimansko horo    [Em],8/16,Em,,Balkan_misc
+mid/balkan/Balkan_misc__Slunce_Gree-D-24-3.mid,balkan,Balkan,slunce_gree-d-24-3,Sl\uunce Gree    [D],11+7/16,Dmix,,Balkan_misc
+mid/balkan/Balkan_misc__Slunce_Gree-E-24-3.mid,balkan,Balkan,slunce_gree-e-24-3,Sl\uunce Gree    (E),11+7/16,Emix,,Balkan_misc
+mid/balkan/Balkan_misc__Varnenski_Predsvatben_Tans-Am-256-12.mid,balkan,Balkan,varnenski_predsvatben_tans-am-256-12,Varnenski Pred Svatben Tans,9/8,Am,,Balkan_misc
+mid/balkan/Balkan_song__Misirlou_Amin.mid,balkan,Balkan,misirlou,"Misirlou   (""Am"")",4/4,Am,,Balkan_song
+mid/balkan/Balkan_tune__DvaPatiNaDjasno_D.mid,balkan,Balkan,dvapatinadjasno,Dva p\^ati na djasno,6/8,D,,Balkan_tune
+mid/balkan/Balkan_tune__Kopanica01_D.mid,balkan,Balkan,kopanica01,Kopanica,7/16,Dmix,kopanica,Balkan_tune
+mid/balkan/Balkan_tune__PomashkoShirto_Em.mid,balkan,Balkan,pomashkoshirto,Poma\vsko \vSirto,7/16,Em,,Balkan_tune
+mid/balkan/Balkan_tune__PomashkoShirto_Fsm.mid,balkan,Balkan,pomashkoshirto_fsm,Poma\vsko \vSirto,7/16,F#m,,Balkan_tune
+mid/balkan/Balkan_waltz__TamoDaleko_Gm_W.utf8.mid,balkan,Balkan,tamodaleko_gm_w.utf8,Tamo daleko    [Gm],3/4,Gm,waltz,Balkan_waltz
+mid/balkan/Bulgaria__DelijskaRachenica_D.mid,balkan,Bulgaria,delijskarachenica,Delijska R\ua\vcenica,7/16,Dphr^F,,Bulgaria
+mid/balkan/Bulgaria__DelijskoPravo_D.mid,balkan,Bulgaria,delijskopravo,Delijsko Pravo,6/16,Dphr^F,"pravo, jig",Bulgaria
+mid/balkan/Bulgaria__Dospatsko.mid,balkan,Bulgaria,dospatsko,Dospatsko Oro  [Em],7/8,Em,,Bulgaria
+mid/balkan/Bulgaria__Gankino2.mid,balkan,Bulgaria,gankino2,Kopanica/Gankino #2   [Dm],11/16,=F^G,"gankino, kopanica",Bulgaria
+mid/balkan/Bulgaria__GrancharskoHoro.mid,balkan,Bulgaria,grancharskohoro,Gr\uan\vcarsko Horo #1,9/16,F,,Bulgaria
+mid/balkan/Bulgaria__JambolskoPajdushko_Am.mid,balkan,Bulgaria,jambolskopajdushko,Jambolsko Pajdu\vsko (Am),5/8,Am,pajdu\vsko,Bulgaria
+mid/balkan/Bulgaria__JoveMalojMome1.mid,balkan,Bulgaria,jovemalojmome1,Jove Maloj Mome,11+7/16,Am,,Bulgaria
+mid/balkan/Bulgaria__JoveMalojMome2.mid,balkan,Bulgaria,jovemalojmome2,Jove Malaj Mome,18/8,Am,,Bulgaria
+mid/balkan/Bulgaria__KOP_KrivoHoro2.mid,balkan,Bulgaria,kop_krivohoro2,Krivo Horo,11/16,A^c^f_B,kopanica,Bulgaria
+mid/balkan/Bulgaria__KOP_Ludo_Dm.mid,balkan,Bulgaria,kop_ludo,Ludo Kopano,11/16,Am,,Bulgaria
+mid/balkan/Bulgaria__KOP_Novoselsko.mid,balkan,Bulgaria,kop_novoselsko,Novoselsko Kopanica,11/16,DDor,kopanica,Bulgaria
+mid/balkan/Bulgaria__Karamfil.mid,balkan,Bulgaria,karamfil,Karamfil    [Dm],7/16,Dm,lesnoto,Bulgaria
+mid/balkan/Bulgaria__Kop_Cerovska.mid,balkan,Bulgaria,kop_cerovska,Cerovska Kopanica,11/16,ADor,kopanica,Bulgaria
+mid/balkan/Bulgaria__Kop_LudoKopano.mid,balkan,Bulgaria,kop_ludokopano,Ludo Kopano,11/16,Am,,Bulgaria
+mid/balkan/Bulgaria__Les_BolenLeziMladStojan.mid,balkan,Bulgaria,les_bolenlezimladstojan,Bolen le\vzi mlad Stojan    [Bb],7/8,Bb,lesnoto,Bulgaria
+mid/balkan/Bulgaria__Les_IzDoluIde.mid,balkan,Bulgaria,les_izdoluide,Iz dolu ide  [C],7/8,C,lesnoto,Bulgaria
+mid/balkan/Bulgaria__Les_Karamfil.mid,balkan,Bulgaria,les_karamfil,Karamfil    [Dm],7/16,Dm,lesnoto,Bulgaria
+mid/balkan/Bulgaria__Les_TuginataPustaDaOstane.mid,balkan,Bulgaria,les_tuginatapustadaostane,Tuginata pusta da ostane,7/8,G,lesnoto,Bulgaria
+mid/balkan/Bulgaria__MariMariiko.mid,balkan,Bulgaria,marimariiko,Mari Mariiko,C,D,,Bulgaria
+mid/balkan/Bulgaria__NedaVoda.mid,balkan,Bulgaria,nedavoda,Neda voda nalivala,none % 11/8,"D_B_E^F	% The melody has no B notes, but a harmony might.",,Bulgaria
+mid/balkan/Bulgaria__Paj_Jambolsko.mid,balkan,Bulgaria,paj_jambolsko,Jambolsko Pajdu\vsko (Dm),5/8,Dm,pajdu\vsko,Bulgaria
+mid/balkan/Bulgaria__Pravo_3.mid,balkan,Bulgaria,pravo_3,Pravo Horo,6/16,Bm,pravo,Bulgaria
+mid/balkan/Bulgaria__Pravo_Delijsko.mid,balkan,Bulgaria,pravo_delijsko,Delijsko Pravo,6/16,Dphr^F,"pravo, jig",Bulgaria
+mid/balkan/Bulgaria__Pravo_GergebunarskoHoro.mid,balkan,Bulgaria,pravo_gergebunarskohoro,Gergebunarsko Horo,6/8,DMix,pravo,Bulgaria
+mid/balkan/Bulgaria__Pravo_PravoHoro3.mid,balkan,Bulgaria,pravo_pravohoro3,Pravo Horo,6/16,Bm,pravo,Bulgaria
+mid/balkan/Bulgaria__RACH1.mid,balkan,Bulgaria,rach1,R\ua\vcenica,7/8,G,,Bulgaria
+mid/balkan/Bulgaria__RACH2.mid,balkan,Bulgaria,rach2,Delijska R\ua\vcenica,7/16,Dphr^F,,Bulgaria
+mid/balkan/Bulgaria__RACH3.mid,balkan,Bulgaria,rach3,R\ua\vcenica for Three  [F],7/8,F,,Bulgaria
+mid/balkan/Bulgaria__RAT1.mid,balkan,Bulgaria,rat1,Ratevka,7/8,DPhr^F,,Bulgaria
+mid/balkan/Bulgaria__RachForThree.mid,balkan,Bulgaria,rachforthree,R\ua\vcenica for Three  [F],7/8,F,,Bulgaria
+mid/balkan/Bulgaria__Rach_Delijska.mid,balkan,Bulgaria,rach_delijska,Delijska R\ua\vcenica,7/16,Dphr^F,,Bulgaria
+mid/balkan/Bulgaria__Rachenica1_A.mid,balkan,Bulgaria,rachenica1,R\ua\vcenica,7/8,A,,Bulgaria
+mid/balkan/Bulgaria__Radino.mid,balkan,Bulgaria,radino,Radino horo,12/16,C,,Bulgaria
+mid/balkan/Bulgaria__Ratevka_D.mid,balkan,Bulgaria,ratevka,Ratevka,7/8,DPhr^F,,Bulgaria
+mid/balkan/Bulgaria__Reka_Dobrudjanska.mid,balkan,Bulgaria,reka_dobrudjanska,Dobrudjanska R\ueka,2/4,D,,Bulgaria
+mid/balkan/Bulgaria__RipnaMaca.mid,balkan,Bulgaria,ripnamaca,Ripna Maca,7/8,C,,Bulgaria
+mid/balkan/Bulgaria__SadiloMome.mid,balkan,Bulgaria,sadilomome,Sadilo Mome,7/8,Ddor,,Bulgaria
+mid/balkan/Bulgaria__SadiloMome_AmBm.mid,balkan,Bulgaria,sadilomome_ambm,Sadilo Mome,7/8,Ador,,Bulgaria
+mid/balkan/Bulgaria__SadiloMome_CmDm.mid,balkan,Bulgaria,sadilomome_cmdm,Sadilo Mome,7/8,Cdor,,Bulgaria
+mid/balkan/Bulgaria__SadiloMome_DmEm.mid,balkan,Bulgaria,sadilomome_dmem,Sadilo Mome,7/8,Ddor,,Bulgaria
+mid/balkan/Bulgaria__SevernyashkaRachenica_Am.mid,balkan,Bulgaria,severnyashkarachenica,Severnya\vska R\^a\vcenica  [Am],7/8,Am,rachenica,Bulgaria
+mid/balkan/Bulgaria__UtarchinskaRachenica.mid,balkan,Bulgaria,utarchinskarachenica,Ut\uar\vcinska R\ua\vcenica,7/16,APhr^c,rachenica,Bulgaria
+mid/balkan/Bulgaria_misc__Bucimis_No3_DC-AmA-64-0.mid,balkan,Bulgaria,bucimis_no3_dc-ama-64-0,Bu\vcimi\vs   #3,8+7/16,Ador,,Bulgaria_misc
+mid/balkan/Bulgaria_pajdushko__Pajdushko1-C.mid,balkan,Bulgaria,pajdushko1-c,Pajdu\vsko #1   [C],5/8,C,Pajdushko,Bulgaria_pajdushko
+mid/balkan/Bulgaria_pajdushko__Pajdushko1-D.mid,balkan,Bulgaria,pajdushko1-d,Pajdu\vsko #1   [D],5/8,D,Pajdushko,Bulgaria_pajdushko
+mid/balkan/Croatia__Cigancica_Am.mid,balkan,Croatia,cigancica,Cigan\vcica,2/4,Am,,Croatia
+mid/balkan/Croatia__HopaHopa.mid,balkan,Croatia,hopahopa,Hopa Hopa,2/4,F,,Croatia
+mid/balkan/Croatia__KadJaPodjohNaBembashu.mid,balkan,Croatia,kadjapodjohnabembashu,"Kad ja po\doh na Bemba\vsu,   [Am]",3/2,Am,"pravo, sevdalinka",Croatia
+mid/balkan/Croatia__MojaDiridika.mid,balkan,Croatia,mojadiridika,Moja diridika,2/4,G,,Croatia
+mid/balkan/Croatia__SestinskiDrmes.mid,balkan,Croatia,sestinskidrmes,Sestinski Drmes,2/4,F,drmes,Croatia
+mid/balkan/Croatia_kolo__Ciro_Kolo-A-16-2.mid,balkan,Croatia,ciro_kolo-a-16-2,\'Ciro Kolo,2/4,A,,Croatia_kolo
+mid/balkan/Croatia_kolo__Ciro_Kolo-C-16-2.mid,balkan,Croatia,ciro_kolo-c-16-2,\'Ciro Kolo,2/4,C,,Croatia_kolo
+mid/balkan/Croatia_kolo__Ciro_Kolo-D-16-2.mid,balkan,Croatia,ciro_kolo-d-16-2,\'Ciro Kolo,2/4,D,,Croatia_kolo
+mid/balkan/Croatia_kolo__Ciro_Kolo-G-16-2.mid,balkan,Croatia,ciro_kolo-g-16-2,\'Ciro Kolo,2/4,G,,Croatia_kolo
+mid/balkan/Croatia_kolo__LickoKolo_Em.mid,balkan,Croatia,lickokolo,Pjevaj mi Pjevaj,4/4,Edor,,Croatia_kolo
+mid/balkan/Croatia_kolo__Pjevaj_mi_pjevaj_Em.mid,balkan,Croatia,pjevaj_mi_pjevaj,Pjevaj mi Pjevaj,4/4,Edor,,Croatia_kolo
+mid/balkan/Croatia_song__KoloKalendara_Cw.mid,balkan,Croatia,kolokalendara_cw,Kolo Kalendara  [C],2/4,C,,Croatia_song
+mid/balkan/Croatia_tune__AjdeLepaMaro_D.mid,balkan,Croatia,ajdelepamaro,Ajde Lepa Maro (D),2/4,D,Kolo,Croatia_tune
+mid/balkan/Croatia_tune__DrmesIzZdencine_A.mid,balkan,Croatia,drmesizzdencine,Drme\vs iz Zden\vcine (in A),C|,A,drmesh,Croatia_tune
+mid/balkan/Croatia_tune__KoloKalendara_A.mid,balkan,Croatia,kolokalendara,Kolo Kalendara  [A],2/4,A,,Croatia_tune
+mid/balkan/Croatia_tune__KriciKriciTicek_AD.mid,balkan,Croatia,kricikriciticek_ad,Kri\vci kri\vci ti\vcek (A/D),2/4,A,drme\vs,Croatia_tune
+mid/balkan/Croatia_tune__KriciKriciTicek_CF.mid,balkan,Croatia,kricikriciticek_cf,Kri\vci kri\vci ti\vcek (C/F),2/4,C,drme\vs,Croatia_tune
+mid/balkan/Croatia_tune__KriciKriciTicek_DG.mid,balkan,Croatia,kricikriciticek_dg,Kri\vci kri\vci ti\vcek (D/G),2/4,D,drme\vs,Croatia_tune
+mid/balkan/Croatia_tune__KriciKriciTicek_GC.mid,balkan,Croatia,kricikriciticek_gc,Kri\vci kri\vci ti\vcek (G/C),2/4,G,drme\vs,Croatia_tune
+mid/balkan/Croatia_tune__PrekidKolo_A.mid,balkan,Croatia,prekidkolo,Prekid Kolo   [A],4/4,A,,Croatia_tune
+mid/balkan/Croatia_tune__Shrotesh_A.mid,balkan,Croatia,shrotesh,\vSrote\vs   [A],C,A,,Croatia_tune
+mid/balkan/Greece__ApoTinAthina.mid,balkan,Greece,apotinathina,Ap\'o tin Ath\'ina,C,Dm,syrtos,Greece
+mid/balkan/Greece__DioKardies.mid,balkan,Greece,diokardies,Dio Kardies  [Gm],7/8,Gdor,kalamatianos,Greece
+mid/balkan/Greece__Kal_Samiotissa.mid,balkan,Greece,kal_samiotissa,Kalamatian\'os: Samiotissa    [G],7/8,G,kalamatianos,Greece
+mid/balkan/Greece__Kalamatianos1.mid,balkan,Greece,kalamatianos1,Kalamatianos 1,7/8,C,,Greece
+mid/balkan/Greece__Kalamatianos2.mid,balkan,Greece,kalamatianos2,Kalamatian\'os 2 [G],7/8,G,kalamatianos,Greece
+mid/balkan/Greece__Kasaposerviko.mid,balkan,Greece,kasaposerviko,Kasaposerviko,2/4,D,,Greece
+mid/balkan/Greece__Lerikos.mid,balkan,Greece,lerikos,Lerikos  [Gm],4/4,Gm,,Greece
+mid/balkan/Greece__StroseToStromaSou.mid,balkan,Greece,strosetostromasou,Strose to stroma sou,2/4,G,,Greece
+mid/balkan/Greece__SyrtosHiotikos.mid,balkan,Greece,syrtoshiotikos,Ena Karavi apo ti Hio    [F],C,F,"syrtos, hiotikos",Greece
+mid/balkan/Greece__SyrtosPsaropoula1.mid,balkan,Greece,syrtospsaropoula1,Syrtos: Psaropoula,2/4,C,syrtos,Greece
+mid/balkan/Greece__SyrtosSamos.mid,balkan,Greece,syrtossamos,Syrtos from Samos,C,Cm,syrtos,Greece
+mid/balkan/Greece__VariHasapiko2.mid,balkan,Greece,varihasapiko2,Varis Hasapikos II  [Am],4/4,Am,hasapikos,Greece
+mid/balkan/Greece_hasapikos__PeraStous_Am.mid,balkan,Greece,perastous,Pera stous pera kabous    [Am],2/4,Am,"fast hasapikos, hora",Greece_hasapikos
+mid/balkan/Greece_hasapikos__Pera_stous_pera_kabous-Dm-32-2.mid,balkan,Greece,pera_stous_pera_kabous-dm-32-2,Pera stous pera kabous    [Dm],2/4,Dm,"fast hasapikos, hora",Greece_hasapikos
+mid/balkan/Greece_hasapikos__Pera_stous_pera_kabous-Em-32-2.mid,balkan,Greece,pera_stous_pera_kabous-em-32-2,Pera stous pera kabous    [Em],2/4,Em,"fast hasapikos, hora",Greece_hasapikos
+mid/balkan/Greece_save__Ikariatikos.mid,balkan,Greece,ikariatikos,Ikariatikos,4/4,Bm,,Greece_save
+mid/balkan/Greece_save__Menousis_D.mid,balkan,Greece,menousis,Menousis,4/4,D,,Greece_save
+mid/balkan/Greece_save__OsonZesFainu.mid,balkan,Greece,osonzesfainu,Oson zes fainu,6/8,E dorian %or rather: ancient Greek phrygian,Drinking song,Greece_save
+mid/balkan/Greece_save__Povrateno.mid,balkan,Greece,povrateno,Povrateno [G],4/4,G_A=B,,Greece_save
+mid/balkan/Greece_song__Apo_tin_Athina_Dm.mid,balkan,Greece,apo_tin_athina,Ap\'o tin Ath\'ina,C,Dm,syrtos,Greece_song
+mid/balkan/Greece_song__Misirlou_Amin_w.mid,balkan,Greece,misirlou_amin_w,"Misirlou   (""Am"")",4/4,Am,,Greece_song
+mid/balkan/Greece_song__Misirlou_Ehjz_w.mid,balkan,Greece,misirlou_ehjz_w,Misirlou   [Ehjz],4/4,E^d^G=c=F,,Greece_song
+mid/balkan/Greece_song__Misirlou_Gmin_w.mid,balkan,Greece,misirlou_gmin_w,"Misirlou   (""Gm"")",4/4,Gm,,Greece_song
+mid/balkan/Greece_song__MiteritsaMouGlikia_Am.mid,balkan,Greece,miteritsamouglikia,Miter\'itsa mou gliki\'a  [Am],2/4,Am,,Greece_song
+mid/balkan/Greece_song__Samiotissa_Gw.mid,balkan,Greece,samiotissa_gw,Samiotissa,7/8,G,kalamatianos,Greece_song
+mid/balkan/Greece_song__StroseToStromaSou_G_w.mid,balkan,Greece,strosetostromasou_g_w,Strose to stroma sou,2/4,G,,Greece_song
+mid/balkan/Greece_song__StroseToStromaSou_G_w_6.mid,balkan,Greece,strosetostromasou_g_w_6,Strose to stroma sou,6/16,G,,Greece_song
+mid/balkan/Greece_song__Yerakina_C_w.mid,balkan,Greece,yerakina_c_w,Yerakina,7/8,C,kalamatianos,Greece_song
+mid/balkan/Greece_syrtos__Ena_Karavi_apo_ti_Hio-F.mid,balkan,Greece,ena_karavi_apo_ti_hio-f,Ena Karavi apo ti Hio    [F],C,F,"syrtos, hiotikos",Greece_syrtos
+mid/balkan/Greece_syrtos__Ena_Karavi_apo_ti_Hio-G.mid,balkan,Greece,ena_karavi_apo_ti_hio-g,Ena Karavi apo ti Hio    (G),C,G,"syrtos, hiotikos",Greece_syrtos
+mid/balkan/Greece_syrtos__SyrtosKritikos2_Dm.mid,balkan,Greece,syrtoskritikos2,Kritikos Syrtos [Dm],4/4,Ddor,,Greece_syrtos
+mid/balkan/Greece_syrtos__SyrtosPsaropoula_C_1V.mid,balkan,Greece,syrtospsaropoula_c_1v,Syrtos: Psaropoula,2/4,C,syrtos,Greece_syrtos
+mid/balkan/Greece_syrtos__SyrtosPsaropoula_C_2V.mid,balkan,Greece,syrtospsaropoula_c_2v,Syrtos: Psaropoula,2/4,C,syrtos,Greece_syrtos
+mid/balkan/Greece_syrtos__Syrtos_Samos_Cm.mid,balkan,Greece,syrtos_samos,Syrtos from Samos,C,Cm,syrtos,Greece_syrtos
+mid/balkan/Greece_tsamikos__MariaPentayiotissa_Am.mid,balkan,Greece,mariapentayiotissa,Maria Pentayiotissa,3/4,Ador,tsamikos,Greece_tsamikos
+mid/balkan/Greece_tsamikos__Tsamikos1_Am.mid,balkan,Greece,tsamikos1,Tsamikos,6/8,Am,,Greece_tsamikos
+mid/balkan/Greece_tsamikos__Tsamikos2_Dm.mid,balkan,Greece,tsamikos2,Tsamiko,3/4,Dm,,Greece_tsamikos
+mid/balkan/Greece_tsamikos__Tsamikos3_Am.mid,balkan,Greece,tsamikos3,Tsamikos   [Am],3/4,Am,,Greece_tsamikos
+mid/balkan/Greece_tune__FDB_Kalamatiano-A-48-3.mid,balkan,Greece,fdb_kalamatiano-a-48-3,FDB Kalamatiano    (A),7/8,Amix,,Greece_tune
+mid/balkan/Greece_tune__FDB_Kalamatiano-G-48-3.mid,balkan,Greece,fdb_kalamatiano-g-48-3,FDB Kalamatiano    [G],7/8,Gmix,,Greece_tune
+mid/balkan/Greece_tune__Hasapiko2_Am.mid,balkan,Greece,hasapiko2,Varis Hasapikos II,4/4,Am,hasapikos,Greece_tune
+mid/balkan/Greece_tune__HasapikoHorosJ_D.mid,balkan,Greece,hasapikohorosj,Hasapikos Horos   [D],2/4,Dphr	% really D hijaz,,Greece_tune
+mid/balkan/Greece_tune__Hasapikos2_Am.mid,balkan,Greece,hasapikos2,Varis Hasapikos II,4/4,Am,hasapikos,Greece_tune
+mid/balkan/Greece_tune__Kal_Samiotissa_G_w.mid,balkan,Greece,kal_samiotissa_g_w,Kalamatian\'os: Samiotissa,7/8,G,kalamatianos,Greece_tune
+mid/balkan/Greece_tune__Kalamatianos1v1.mid,balkan,Greece,kalamatianos1v1,Kalamatianos 1,7/8,C,,Greece_tune
+mid/balkan/Greece_tune__Kalamatianos1v2.mid,balkan,Greece,kalamatianos1v2,Kalamatian\'os 2 [G],7/8,G,kalamatianos,Greece_tune
+mid/balkan/Greece_tune__Koftos_hi_Dm.mid,balkan,Greece,koftos_hi,Koftos  [Dm],C,Dm,,Greece_tune
+mid/balkan/Greece_tune__Koftos_lo_Dm.mid,balkan,Greece,koftos_lo,Koftos  [Dm],C,Dm,,Greece_tune
+mid/balkan/Greece_tune__Lefkaditikos_C.mid,balkan,Greece,lefkaditikos,Lefkaditikos  [C/Am],4/4,C,syrtos+kalamatianos,Greece_tune
+mid/balkan/Greece_tune__Milo_mou_Kokkino-C-24-3.mid,balkan,Greece,milo_mou_kokkino-c-24-3,M\'ilo mou k\'okkino,7/8,C,Kalamatiano,Greece_tune
+mid/balkan/Greece_tune__Milo_mou_Kokkino-C-24-3W.mid,balkan,Greece,milo_mou_kokkino-c-24-3w,M\'ilo mou k\'okkino,7/8,C,Kalamatiano,Greece_tune
+mid/balkan/Greece_tune__Milo_mou_Kokkino-D-24-3.mid,balkan,Greece,milo_mou_kokkino-d-24-3,M\'ilo mou k\'okkino,7/8,D,Kalamatiano,Greece_tune
+mid/balkan/Greece_tune__Milo_mou_Kokkino_W.mid,balkan,Greece,milo_mou_kokkino_w,M\'ilo mou k\'okkino,7/8,C,Kalamatiano,Greece_tune
+mid/balkan/Greece_tune__Milo_mou_Kokkino_WG.mid,balkan,Greece,milo_mou_kokkino_wg,M\'ilo mou k\'okkino,7/8,C,Kalamatiano,Greece_tune
+mid/balkan/Greece_tune__Sfarlis_D.mid,balkan,Greece,sfarlis,Sfarlis,9/8,D,,Greece_tune
+mid/balkan/Greece_tune__TinKardiaMTinKlidomeni_Am.mid,balkan,Greece,tinkardiamtinklidomeni,Tin Kardia m'tin Klidomeni [Am],6/8,Am,Zonaradikos,Greece_tune
+mid/balkan/Greece_tune__Tsanakaliotissa_Dm.mid,balkan,Greece,tsanakaliotissa,Tsanakaliotissa,7/8,Ddor,kalamatianos,Greece_tune
+mid/balkan/Macedonia__IgrajMome.mid,balkan,Macedonia,igrajmome,Igraj Mome,9/8,G,,Macedonia
+mid/balkan/Macedonia__Igraj_Mome_2V-G-42-6.mid,balkan,Macedonia,igraj_mome_2v-g-42-6,Igraj Mome,9/8,G,,Macedonia
+mid/balkan/Macedonia__KatusheMome1_D.mid,balkan,Macedonia,katushemome1,Katu\vse Mome,9/8,D,,Macedonia
+mid/balkan/Macedonia__KosturskoOro_C.mid,balkan,Macedonia,kosturskooro,Dodek je moma pri majka,7/8,C,lesnoto,Macedonia
+mid/balkan/Macedonia__Les_MiGoZatvorile.mid,balkan,Macedonia,les_migozatvorile,Mi Go Zatvorile (Lesnoto),7/8,D,,Macedonia
+mid/balkan/Macedonia__MiGoZatvorileLesnoto_D.mid,balkan,Macedonia,migozatvorilelesnoto,Mi Go Zatvorile (Lesnoto),7/8,D,,Macedonia
+mid/balkan/Macedonia__SKUD.mid,balkan,Macedonia,skud,Skudrinka,2/4,A,,Macedonia
+mid/balkan/Macedonia__SandanskoOro.mid,balkan,Macedonia,sandanskooro,Sandansko Oro,9.9.4/8,Dm,Horo,Macedonia
+mid/balkan/Macedonia__Skudrinka.mid,balkan,Macedonia,skudrinka,Skudrinka,2/4,A,,Macedonia
+mid/balkan/Macedonia__TinoMori.mid,balkan,Macedonia,tinomori,Tino Mori,7/8,G,,Macedonia
+mid/balkan/Macedonia__Tune_from_Ohrid_Macedonia_1.mid,balkan,Macedonia,tune_from_ohrid_macedonia_1,"Tune from Ohrid, Macedonia",7/8,Dm,,Macedonia
+mid/balkan/Macedonia_cocek__NaKhelavNaGilavav_Am.mid,balkan,Macedonia,nakhelavnagilavav,"Na Khelav, na Gilavav",4/4,Am,\vCo\vcek,Macedonia_cocek
+mid/balkan/Macedonia_gankino__Oj_ti_momche_Ohridjanche-Fm-16-2.mid,balkan,Macedonia,oj_ti_momche_ohridjanche-fm-16-2,Oj ti mom\vce Ohridjan\vce,11/8,Fm,gankino,Macedonia_gankino
+mid/balkan/Macedonia_lesnoto__AkoUmram_Dm.mid,balkan,Macedonia,akoumram,Ako umram il' zaginam  [Dm],7/8,Dm,lesnoto,Macedonia_lesnoto
+mid/balkan/Macedonia_lesnoto__AkoUmram_Dm_w.mid,balkan,Macedonia,akoumram_dm_w,Ako umram il' zaginam,7/8,Dm,lesnoto,Macedonia_lesnoto
+mid/balkan/Macedonia_lesnoto__Kara_Mustafa-Am.mid,balkan,Macedonia,kara_mustafa-am,Kara Mustafa   [Am],7/8,Am,lesnoto,Macedonia_lesnoto
+mid/balkan/Macedonia_lesnoto__Kara_Mustafa-Em.mid,balkan,Macedonia,kara_mustafa-em,Kara Mustafa   [Em],7/8,Em,lesnoto,Macedonia_lesnoto
+mid/balkan/Macedonia_lesnoto__Karamfilo_F.mid,balkan,Macedonia,karamfilo,Karamfilo  [F],7/8,F,lesnoto,Macedonia_lesnoto
+mid/balkan/Macedonia_lesnoto__Karamfilo_F_W.mid,balkan,Macedonia,karamfilo_f_w,Karamfilo,7/8,F,lesnoto,Macedonia_lesnoto
+mid/balkan/Macedonia_song__Kara_Mustafa-Dm_w.mid,balkan,Macedonia,kara_mustafa-dm_w,Kara Mustafa   [Dm],7/8,Dm,lesnoto,Macedonia_song
+mid/balkan/Romania__Ardeleana.mid,balkan,Romania,ardeleana,Ardelean\ua,7/16,D,,Romania
+mid/balkan/Romania__Boiereasca_7.mid,balkan,Romania,boiereasca_7,Boiereasca,2/4,Ador=c^d,"bulgar, sher",Romania
+mid/balkan/Romania__Boiereasca_8.mid,balkan,Romania,boiereasca_8,Boiereasca,2/4,A^f=c^d,,Romania
+mid/balkan/Romania__Ciocarlanul_C.mid,balkan,Romania,ciocarlanul,Cioc\^arlanul,4/4,C,,Romania
+mid/balkan/Romania__DeALungul.mid,balkan,Romania,dealungul,De-a-Lungul    [G],9/16,G,,Romania
+mid/balkan/Romania__FecurescFecuresc.mid,balkan,Romania,fecurescfecuresc,Fecuresc Fecuresc,10/16,D,,Romania
+mid/balkan/Romania__HoraDinMaurodin.mid,balkan,Romania,horadinmaurodin,Hora din Maurodin,2/4,D,,Romania
+mid/balkan/Romania__HoraFetelor.mid,balkan,Romania,horafetelor,Hora Fetelor,6/8,G,,Romania
+mid/balkan/Romania__HoraFetelor_PS.mid,balkan,Romania,horafetelor_ps,Hora Fetelor,4/4,G,,Romania
+mid/balkan/Romania__HoraLaPatru.mid,balkan,Romania,horalapatru,Hora la Patru,2/4,E^g,,Romania
+mid/balkan/Romania__HoraSpoitorilor.mid,balkan,Romania,horaspoitorilor,Hora Spoitorilor,C|,Am,,Romania
+mid/balkan/Romania__INV1.mid,balkan,Romania,inv1,Invirtita,7/8,Am,,Romania
+mid/balkan/Romania__INV2.mid,balkan,Romania,inv2,Invirtita Din Luna Turda,7/8,D,,Romania
+mid/balkan/Romania__InGradinaLuiIon.mid,balkan,Romania,ingradinaluiion,In Gradina Lui Ion,3/4,C,,Romania
+mid/balkan/Romania__InvirtitaDinLunaTurda.mid,balkan,Romania,invirtitadinlunaturda,Invirtita Din Luna Turda,7/8,D,,Romania
+mid/balkan/Romania__InvirtitaYves.mid,balkan,Romania,invirtitayves,Invirtita (Yves'),7/8,C,,Romania
+mid/balkan/Romania__Joc_de_Batransec_de_la_Niculitel.mid,balkan,Romania,joc_de_batransec_de_la_niculitel,Joc de Batransec de la Niculitel,4/4,C,,Romania
+mid/balkan/Romania_hora__Hora_Veche_Am.mid,balkan,Romania,hora_veche,Hora Veche   (Am),6/16,Am,,Romania_hora
+mid/balkan/Romania_tune__Bade_palarie_noua-D-24-3.mid,balkan,Romania,bade_palarie_noua-d-24-3,Bade palarie noua,3/4,D,,Romania_tune
+mid/balkan/Romania_tune__Brasoveanca-C-16-2.mid,balkan,Romania,brasoveanca-c-16-2,Brasoveanca,2/4,F,,Romania_tune
+mid/balkan/Romania_tune__Cimpoi_SS.mid,balkan,Romania,cimpoi_ss,Cimpoi,6/8,C,,Romania_tune
+mid/balkan/Romania_tune__Sarba_lui_Zdrelea-C-32-2.mid,balkan,Romania,sarba_lui_zdrelea-c-32-2,S\^arba lui Zdrelea,2/4,"C	% also F, Dm",,Romania_tune
+mid/balkan/Romania_tune__Sobolanul_D.mid,balkan,Romania,sobolanul,"\,Sobolanul (D)",none,D,,Romania_tune
+mid/balkan/Romania_tune__Trandafir_de_la_Moldova-C-42-3.mid,balkan,Romania,trandafir_de_la_moldova-c-42-3,Trandafir de la Moldova,2/4,C,,Romania_tune
+mid/balkan/Romania_tune__Trandafirul-F-32-2.mid,balkan,Romania,trandafirul-f-32-2,Trandafirul,2/4,F,,Romania_tune
+mid/balkan/Romania_tune__Zarzarica_Zarzarea-C-32-2.mid,balkan,Romania,zarzarica_zarzarea-c-32-2,"Z\^arz\^ariz\^a, z\^arz\^area",2/4,C,,Romania_tune
+mid/balkan/Serbia__AjdeJano.mid,balkan,Serbia,ajdejano,Ajde Jano,7/8,Dm,lesnoto,Serbia
+mid/balkan/Serbia__BISE1.mid,balkan,Serbia,bise1,Biserka,3/8,Gm,,Serbia
+mid/balkan/Serbia__KatusheMome.mid,balkan,Serbia,katushemome,Katu\^se Mome,9/8,G,,Serbia
+mid/balkan/Serbia__NataljinoKolo_A.mid,balkan,Serbia,nataljinokolo,Nataljino Kolo (in A),2/4,A,,Serbia
+mid/balkan/Serbia__NebeskoKolo_A.mid,balkan,Serbia,nebeskokolo,Nebesko Kolo,2/4,A,,Serbia
+mid/balkan/Serbia__OPSA.mid,balkan,Serbia,opsa,Opsa!,C,Dmix,,Serbia
+mid/balkan/Serbia__Orijent_A.mid,balkan,Serbia,orijent,Orijent,2/4,AMix,,Serbia
+mid/balkan/Serbia__Pinosavka.mid,balkan,Serbia,pinosavka,Pinosavka,4/4,G,,Serbia
+mid/balkan/Serbia__SashinoKolo_2.mid,balkan,Serbia,sashinokolo_2,Sa\vsino Kolo,2/4,D_B^f^c,kolo,Serbia
+mid/balkan/Serbia__SashinoKolo_6.mid,balkan,Serbia,sashinokolo_6,Sa\vsino Kolo,6/16,D_B^f^c,kolo,Serbia
+mid/balkan/Serbia__SavilaSeBelaLoza_1.mid,balkan,Serbia,savilasebelaloza_1,Savila se bela loza,2/4,C,,Serbia
+mid/balkan/Serbia__SavilaSeBelaLoza_2.mid,balkan,Serbia,savilasebelaloza_2,Savila se bela loza,2/4,C,,Serbia
+mid/balkan/Serbia__ShumadiskoKolo_G.mid,balkan,Serbia,shumadiskokolo,\vSumadisko kolo,4/4,G,,Serbia
+mid/balkan/Serbia__VrniSeVrni.mid,balkan,Serbia,vrnisevrni,Vrni se Vrni,2/4,Bb,,Serbia
+mid/balkan/Serbia__Waltz_ShanoDusho.mid,balkan,Serbia,waltz_shanodusho,\vSano Du\vso  [C],3/4,C,waltz,Serbia
+mid/balkan/lesnoto__Ako_Umram_Dm.mid,balkan,lesnoto,ako_umram,Ako umram il' zaginam  [Dm],7/8,Dm,lesnoto,lesnoto
+mid/balkan/lesnoto__Ako_Umram_Dm_w.mid,balkan,lesnoto,ako_umram_dm_w,Ako umram il' zaginam,7/8,Dm,lesnoto,lesnoto
+mid/balkan/lesnoto__Bitola_C.mid,balkan,lesnoto,bitola,Bitola Moj Roden Kraj   [C],7/8,C,,lesnoto
+mid/balkan/lesnoto__Bolen_Lezi_Mlad_Stojan_Bb.mid,balkan,lesnoto,bolen_lezi_mlad_stojan,Bolen le\vzi mlad Stojan    [Bb],7/8,Bb,lesnoto,lesnoto
+mid/balkan/lesnoto__Daleko_Sam_Ja.mid,balkan,lesnoto,daleko_sam_ja,"Daleko sam ja, daleko si ti",7/8,D,,lesnoto
+mid/balkan/lesnoto__Iz_Dolu_Ide_C.mid,balkan,lesnoto,iz_dolu_ide,Iz dolu ide  [C],7/8,C,lesnoto,lesnoto
+mid/balkan/lesnoto__Jovano_Jovanke_D.mid,balkan,lesnoto,jovano_jovanke,"Jovano, Jovanke",7/16,Dphr^F,lesnoto,lesnoto
+mid/balkan/lesnoto__Jovano_Jovanke_Dw.mid,balkan,lesnoto,jovano_jovanke_dw,"Jovano, Jovanke",7/16,Dphr^F,lesnoto,lesnoto
+mid/balkan/lesnoto__Karam_Fil.mid,balkan,lesnoto,karam_fil,Karam Fil,7/8,F#m,,lesnoto
+mid/balkan/lesnoto__Legnala_Dana.mid,balkan,lesnoto,legnala_dana,Legnala Dana,7/8,C,,lesnoto
+mid/balkan/lesnoto__Les_Bolen_Lezhi.mid,balkan,lesnoto,les_bolen_lezhi,Bolen le\vzi mlad Stojan,7/8,Bb,lesnoto,lesnoto
+mid/balkan/lesnoto__Les_Daleko_Sam.mid,balkan,lesnoto,les_daleko_sam,"Daleko sam ja, daleko si ti",7/8,D,,lesnoto
+mid/balkan/lesnoto__Les_Eleno_Kerko.mid,balkan,lesnoto,les_eleno_kerko,"Lesnoto: Eleno kerko   [Am,C]",7/8,Am,lesnoto,lesnoto
+mid/balkan/lesnoto__Les_Iz_Dolu.mid,balkan,lesnoto,les_iz_dolu,Iz dolu ide  [C],7/8,C,lesnoto,lesnoto
+mid/balkan/lesnoto__Les_Jovano_Jovanke.mid,balkan,lesnoto,les_jovano_jovanke,"Jovano, Jovanke",7/16,Dphr^F,lesnoto,lesnoto
+mid/balkan/lesnoto__Les_Legnala_Dana.mid,balkan,lesnoto,les_legnala_dana,Legnala Dana,7/8,C,,lesnoto
+mid/balkan/lesnoto__Les_Prokleta_Da_Je_Australija.mid,balkan,lesnoto,les_prokleta_da_je_australija,Prokleta da je Australija,7/8,F,lesnoto,lesnoto
+mid/balkan/lesnoto__Les_Shano_Dusho.mid,balkan,lesnoto,les_shano_dusho,\vSano Du\vso  [C],7/8,C,lesnoto,lesnoto
+mid/balkan/lesnoto__Les_Tuginata_Pusta.mid,balkan,lesnoto,les_tuginata_pusta,Tuginata pusta da ostane,7/8,G,lesnoto,lesnoto
+mid/balkan/lesnoto__Les_Zasviril_Stojan.mid,balkan,lesnoto,les_zasviril_stojan,Zasviril Stojan,7/8,Dm,lesnoto,lesnoto
+mid/balkan/lesnoto__Les_Zhalna_Majka.mid,balkan,lesnoto,les_zhalna_majka,\vZalna Majka,7/8,F,lesnoto,lesnoto
+mid/balkan/lesnoto__Liljano_Mome_Bm.mid,balkan,lesnoto,liljano_mome,Liljano Mome,7/8,Bm,lesnoto,lesnoto
+mid/balkan/lesnoto__Liljano_Mome_Dm_w.mid,balkan,lesnoto,liljano_mome_dm_w,Liljano Mome,7/8,Dm,lesnoto,lesnoto
+mid/balkan/lesnoto__Shano_Dusho.mid,balkan,lesnoto,shano_dusho,\vSano Du\vso  [C],7/8,C,lesnoto,lesnoto
+mid/balkan/lesnoto__Shano_Dusho_A_w.mid,balkan,lesnoto,shano_dusho_a_w,\vSano Du\vso  [A],7/8,A,lesnoto,lesnoto
+mid/balkan/lesnoto__Shano_Dusho_D_w.mid,balkan,lesnoto,shano_dusho_d_w,\vSano Du\vso  [D],7/8,D,lesnoto,lesnoto
+mid/balkan/lesnoto__Shano_Dusho_G_w.mid,balkan,lesnoto,shano_dusho_g_w,\vSano Du\vso  [G],7/8,G,lesnoto,lesnoto
+mid/balkan/lesnoto__Shano_Dusho_W.mid,balkan,lesnoto,shano_dusho_w,\vSano Du\vso  [C],3/4,C,waltz,lesnoto
+mid/balkan/lesnoto__Shto_Mi_Je_Milo_D.mid,balkan,lesnoto,shto_mi_je_milo,\vSto mi e milo,7/8,D,,lesnoto
+mid/balkan/lesnoto__Tino_Mori.mid,balkan,lesnoto,tino_mori,Tino Mori,7/8,G,,lesnoto
+mid/balkan/lesnoto__Trgnala_Rumjana_D.mid,balkan,lesnoto,trgnala_rumjana,Trgnala Rumjana,7/8,D,lesnoto,lesnoto
+mid/balkan/lesnoto__Tuginata_Pusta_Da_Ostane.mid,balkan,lesnoto,tuginata_pusta_da_ostane,Tuginata pusta da ostane,7/8,G,lesnoto,lesnoto
+mid/balkan/lesnoto__Zhalna_Majka.mid,balkan,lesnoto,zhalna_majka,\vZalna Majka,7/8,F,lesnoto,lesnoto
+mid/balkan/lesnoto__Zhalna_Majka_F_w.mid,balkan,lesnoto,zhalna_majka_f_w,\vZalna Majka,7/8,F,lesnoto,lesnoto
+mid/balkan/lesnoto__Zhalna_Majka_G_w.mid,balkan,lesnoto,zhalna_majka_g_w,\vZalna Majka,7/8,G,lesnoto,lesnoto
+mid/control/Denmark__AlfredPaHultet.mid,control,Denmark,alfredpahultet,Alfred p\aa Hultet,2/4,D,"polka, polkett",Denmark
+mid/control/Denmark__BarnErFodtIBetlehem.mid,control,Denmark,barnerfodtibetlehem,Et barn er født i Betlehem [G],C,G,,Denmark
+mid/control/Denmark__BrondumsHopsa.mid,control,Denmark,brondumshopsa,Br\ondums Hopsa,2/4,G,hopsa,Denmark
+mid/control/Denmark__ChristiansGykel.mid,control,Denmark,christiansgykel,Christians Gykel,4/4,G,reel,Denmark
+mid/control/Denmark__DanishMasquerade.mid,control,Denmark,danishmasquerade,Danish Masquerade,4/4,G,,Denmark
+mid/control/Denmark__DejligErDenHimmelBlaa.mid,control,Denmark,dejligerdenhimmelblaa,Dejlig er den himmel blaa [D],C,D,,Denmark
+mid/control/Denmark__DetKimerNuTilJulefest.mid,control,Denmark,detkimernutiljulefest,Det kimer nu til Julefest [D],3/4,D,,Denmark
+mid/control/Denmark__FamilieSekstur.mid,control,Denmark,familiesekstur,Familie sekstur,6/8,D,jig,Denmark
+mid/control/Denmark__FederMikel.mid,control,Denmark,federmikel,Feder Mikel [G],2/4,G,fynbo,Denmark
+mid/control/Denmark__FingerPolka_F.mid,control,Denmark,fingerpolka,Fingerpolka,2/4,F,,Denmark
+mid/control/Denmark__GallopKontra.mid,control,Denmark,gallopkontra,Gallop kontra,2/4,D,,Denmark
+mid/control/Denmark__HonseFodder.mid,control,Denmark,honsefodder,H\onsef\odder,6/8,G,jig,Denmark
+mid/control/Denmark__HopsaEGrytthyttansPolskegille.mid,control,Denmark,hopsaegrytthyttanspolskegille,Hopsa efter Grytthyttans Polskegille,2/4,G,hopsa,Denmark
+mid/control/Denmark__HopsaFrRaaby.mid,control,Denmark,hopsafrraaby,Hopsa fra Raaby,2/4,G,hopsa,Denmark
+mid/control/Denmark__JegGikkMegOver_C.mid,control,Denmark,jeggikkmegover,Jeg gikk meg over sjø og land,2/4,C,,Denmark
+mid/control/Denmark__JulenHarBragtVelsignetBud.mid,control,Denmark,julenharbragtvelsignetbud,Julen har bragt velsignet Bud [G],6/8,G,,Denmark
+mid/control/Denmark__Jungfru_C.mid,control,Denmark,jungfru,"Jungfru, jungfru",C,C,,Denmark
+mid/control/Denmark__LittleManInAFix.mid,control,Denmark,littlemaninafix,Bitte mand i knibe,3/4,G,,Denmark
+mid/control/Denmark__LotteGik_G.mid,control,Denmark,lottegik,Lotte gik,2/4,G,,Denmark
+mid/control/Denmark__MinAlskling.mid,control,Denmark,minalskling,"Min \""Alskling",2/4,C,Tango,Denmark
+mid/control/Denmark__MonsHopsa.mid,control,Denmark,monshopsa,Mons hopsa,2/4,G,hopsa,Denmark
+mid/control/Denmark__NaaErDetJulIgjen.mid,control,Denmark,naaerdetjuligjen,N\aa er det jul igjen [D],3/4,D,,Denmark
+mid/control/Denmark__NarVindenEr.mid,control,Denmark,narvindener,N\aar vinden er,2/4,D,s\onderhoning,Denmark
+mid/control/Denmark__OstindiensVelkomet.mid,control,Denmark,ostindiensvelkomet,Ostindiens velkomet,2/4,G,s\onderhoning,Denmark
+mid/control/Denmark__RheinlaenderPolka19.mid,control,Denmark,rheinlaenderpolka19,Rheinl\aender Polka Nr.  19,2/4,G,polka,Denmark
+mid/control/Denmark__RuderEs_F.mid,control,Denmark,ruderes,Ruder Es,2/4,F,,Denmark
+mid/control/Denmark__ShoemakersDance.mid,control,Denmark,shoemakersdance,Skomagerstykket,2/4,G,,Denmark
+mid/control/Denmark__Skomagerstykket.mid,control,Denmark,skomagerstykket,Skomagerstykket,2/4,G,,Denmark
+mid/control/Denmark__SmaaGroderna_F.mid,control,Denmark,smaagroderna,Sm\aa grodorna    [F],2/4,F,,Denmark
+mid/control/Denmark__Sonderho1_A.mid,control,Denmark,sonderho1,S\onderhoning 1,2/4,A,,Denmark
+mid/control/Denmark__Sonderho2_D.mid,control,Denmark,sonderho2,S\onderhoning 2,2/4,D,,Denmark
+mid/control/Denmark__Sonderho3_G.mid,control,Denmark,sonderho3,S\onderhoning 3,2/4,G,,Denmark
+mid/control/Denmark__StdSonderhoning.mid,control,Denmark,stdsonderhoning,S\onderhoning,4/4,D,,Denmark
+mid/control/Denmark__TellingsHopsa.mid,control,Denmark,tellingshopsa,Tellings Hopsa,2/4,G,hopsa,Denmark
+mid/control/Denmark__ToTing.mid,control,Denmark,toting,To Ting,3/4,G,,Denmark
+mid/control/Denmark__ToppedeHone.mid,control,Denmark,toppedehone,den Toppede H\one,2/4,G,,Denmark
+mid/control/England__AccomplishedMaid.mid,control,England,accomplishedmaid,the Accomplished Maid   [F],6/8,F,,England
+mid/control/England__AccordForPinewoods.mid,control,England,accordforpinewoods,Accord for Pinewoods,6/8,Bb,jig,England
+mid/control/England__Alice.mid,control,England,alice,Alice,3/4,A,,England
+mid/control/England__AllAlive.mid,control,England,allalive,All Alive   [Dm],6/8,Dm,jig,England
+mid/control/England__AllInAGardenGreen.mid,control,England,allinagardengreen,All in a Garden Green,C|,G,,England
+mid/control/England__AllThingsAreQuiteSilent.mid,control,England,allthingsarequitesilent,All Things Are Quite Silent,3/4,Dm,waltz,England
+mid/control/England__AshfordAnniversary.mid,control,England,ashfordanniversary,the Ashford Anniversary   [G],C,G,,England
+mid/control/England__AshleysRide.mid,control,England,ashleysride,Ashley's Ride   (C),C|,C,reel,England
+mid/control/England__AuldLangSyne_Song.mid,control,England,auldlangsyne_song,Auld Lang Syne,C,F,,England
+mid/control/England__Bagatelle.mid,control,England,bagatelle,La Bagatelle  (Bb),6/8,Bb,jig,England
+mid/control/England__Balance_the_Straw.mid,control,England,balance_the_straw,Balance the Straw,6/8,G,jig,England
+mid/control/England__BarbarasMaggot.mid,control,England,barbarasmaggot,Barbara's Maggot,3/4,G,waltz,England
+mid/control/England__BareNecessities.mid,control,England,barenecessities,Bare Necessities,3/4,DDor,waltz,England
+mid/control/England__BellsOfNorwich.mid,control,England,bellsofnorwich,Bells of Norwich,C|,C,,England
+mid/control/England__BeveridgesMaggott.mid,control,England,beveridgesmaggott,Mr. Beveridge's Maggott  (Dm),3/4,Dm,minuet,England
+mid/control/England__BonnieKateAsh02_1.mid,control,England,bonniekateash02_1,Bonnie Kate. ASH.02,4/4,A,Cotillion,England
+mid/control/England__BonnyCuckoo.mid,control,England,bonnycuckoo,The Bonny Cuckoo,3/4,D,,England
+mid/control/England__BonnyGreenGarters.mid,control,England,bonnygreengarters,Bonny Green Garters   [G],6/8,G,jig,England
+mid/control/England__BritainsGlory.mid,control,England,britainsglory,Britain's Glory   [D],6/4,D,slow jig,England
+mid/control/England__BritishSorrow.mid,control,England,britishsorrow,British Sorrow,C|,C,,England
+mid/control/England__BritishSorrow1.mid,control,England,britishsorrow1,British Sorrow 1,C|,C,,England
+mid/control/England__BritishSorrow2.mid,control,England,britishsorrow2,British Sorrow 2,C|,C,,England
+mid/control/England__BuryFair.mid,control,England,buryfair,Bury Fair,2/2,F,,England
+mid/control/England__CandleGill_1.mid,control,England,candlegill_1,Candle Gill.,6/8,G,Jig,England
+mid/control/England__CharlesSedleysMinuet.mid,control,England,charlessedleysminuet,Sir Charles Sedley's Minuet    [D],3/4,D,minuet,England
+mid/control/England__CharleyStuart.mid,control,England,charleystuart,Charley Stuart,2/4,C,reel,England
+mid/control/England__Childgrove.mid,control,England,childgrove,Childgrove    [Dm],2/4,Dm,reel,England
+mid/control/England__ChocolateRoundO.mid,control,England,chocolateroundo,The Chocolate Round O,C|,Gm,reel,England
+mid/control/England__CockleShells.mid,control,England,cockleshells,Cockle Shells   [F],C|,F,reel,England
+mid/control/England__ColdAndRaw.mid,control,England,coldandraw,Cold and Raw   [Am],6/8,Am,jig,England
+mid/control/England__ColliersDaughter.mid,control,England,colliersdaughter,The Collier's Daughter   [Gm],C|,Gdor,march,England
+mid/control/England__Come_and_Find_the_Quiet_Center_F.mid,control,England,come_and_find_the_quiet_center,Come and Find the Quiet Center   [F],3/2,F,,England
+mid/control/England__CreamPotTheTheKernStaff_1.mid,control,England,creampotthethekernstaff_1,"Cream Pot, The (The Kern Staff)",6/8,G,,England
+mid/control/England__Daphne.mid,control,England,daphne,Daphne   [Em],6/8,Em,Jig,England
+mid/control/England__DoctorVincentsDelight.mid,control,England,doctorvincentsdelight,Doctor Vincent's Delight,6/8,D,jig,England
+mid/control/England__DressedShip.mid,control,England,dressedship,The Dressed Ship,C|,G,march,England
+mid/control/England__DukeOfKentsWaltz.mid,control,England,dukeofkentswaltz,the Duke of Kent's Waltz   (F),3/4,F,waltz,England
+mid/control/England__EarlyArrival.mid,control,England,earlyarrival,Early Arrival,C|,G,reel,England
+mid/control/England__EarlyFrost.mid,control,England,earlyfrost,an Early Frost,3/4,G,waltz,England
+mid/control/England__EarlyOneMorning.mid,control,England,earlyonemorning,Early One Morning [F],2/4,F,,England
+mid/control/England__EasterThursday.mid,control,England,easterthursday,Easter Thursday,3/2,Dm,,England
+mid/control/England__EmperorOfTheMoon.mid,control,England,emperorofthemoon,the Emperor Of The Moon  [Gm],4/4,Gm,,England
+mid/control/England__FaithlessNancyDawson.mid,control,England,faithlessnancydawson,Faithless Nancy Dawson,C|,D,,England
+mid/control/England__Faithless_Nancy_Dawson.mid,control,England,faithless_nancy_dawson,Faithless Nancy Dawson,C|,D,,England
+mid/control/England__Fantocini.mid,control,England,fantocini,the Fantocini  [F],6/8,F,jig,England
+mid/control/England__FarewellToDevon.mid,control,England,farewelltodevon,Farewell to Devon   [G],3/4,G,waltz,England
+mid/control/England__February18th.mid,control,England,february18th,February 18th,6/8,D,,England
+mid/control/England__FirstOfApril.mid,control,England,firstofapril,The First of April  (F),6/8,F,jig,England
+mid/control/England__FirstOfMay.mid,control,England,firstofmay,First of May,6/8,G,jig,England
+mid/control/England__FopsFancy.mid,control,England,fopsfancy,Fop's Fancy   [F],3/2,F,minuet,England
+mid/control/England__FoxHunters.mid,control,England,foxhunters,the Foxhunter's Jig  [G],9/8,G,slipjig,England
+mid/control/England__Ged_Foleys_Barndance-D-16-3.mid,control,England,ged_foleys_barndance-d-16-3,Ged Foleyâs Barndance,4/4,Dmaj,barndance,England
+mid/control/England__GeudManOfBallangigh.mid,control,England,geudmanofballangigh,The Geud Man of Ballangigh,6/8,,,England
+mid/control/England__GlennTowle.mid,control,England,glenntowle,Glenn Towle  [G],2/4,G,march,England
+mid/control/England__GoodManOfCambridge.mid,control,England,goodmanofcambridge,Good Man of Cambridge,2/2,Am,,England
+mid/control/England__Goodwins_Maggot.mid,control,England,goodwins_maggot,Goodwin's Maggot    [D],9/8	% Originally 9/4,D,,England
+mid/control/England__Gower_Wassail_4-Am-12-0wW.mid,control,England,gower_wassail_4-am-12-0ww,Gower Wassail,3/4	% 6/4 in the book,Ador,air,England
+mid/control/England__GrandmaTilleysPalindrome.mid,control,England,grandmatilleyspalindrome,Grandma Tilley's Palindrome,C|,G,reel,England
+mid/control/England__GreenwichPark_G.mid,control,England,greenwichpark,Greenwich Park    [G],C|,G,,England
+mid/control/England__HalfeHannikin.mid,control,England,halfehannikin,Halfe Hannikin  (F),6/8,F,Jig,England
+mid/control/England__HambletonsRoundO.mid,control,England,hambletonsroundo,Hambleton's Round O,3/2,Cm,minuet,England
+mid/control/England__HandelWithCare.mid,control,England,handelwithcare,Handel With Care  [D],4/4,D,,England
+mid/control/England__HarpersFrolickAsh04_1.mid,control,England,harpersfrolickash04_1,Harper's Frolick. ASH.04,2/4,D,Cotillion,England
+mid/control/England__HeadingForZero.mid,control,England,headingforzero,Heading for Zero,9/8,D,jig,England
+mid/control/England__HeartsEase.mid,control,England,heartsease,Hearts Ease,6/8,Gdor,jig,England
+mid/control/England__HelstonFurry.mid,control,England,helstonfurry,The Helston Furry Dance,C|,Eb,,England
+mid/control/England__HolbornMarch.mid,control,England,holbornmarch,Holborn March  [F],C|,F,,England
+mid/control/England__InTheBleakMidwinter.mid,control,England,inthebleakmidwinter,In the Bleak Midwinter,C|,F,,England
+mid/control/England__IndianPrincess.mid,control,England,indianprincess,the Indian Princess,C|,F,march,England
+mid/control/England__IndianQueen.mid,control,England,indianqueen,The Indian Queen  [C],2/4,C,,England
+mid/control/England__Invitation.mid,control,England,invitation,the Invitation   [F],3/4,F,waltz,England
+mid/control/England__IrishLamentation.mid,control,England,irishlamentation,Irish Lamentation,3/4,G,,England
+mid/control/England__JackyBull.mid,control,England,jackybull,Jacky Bull,6/8,C,,England
+mid/control/England__Jamaica.mid,control,England,jamaica,Jamaica    [F],2/2,F,,England
+mid/control/England__Jimmy_Lyons_Barndance-G-16-3.mid,control,England,jimmy_lyons_barndance-g-16-3,Jimmy Lyon's Barndance,4/4,Gmaj,barndance,England
+mid/control/England__JosefinsWaltz.mid,control,England,josefinswaltz,Josefins dopvals [F],3/4,F,,England
+mid/control/England__JoyAfterSorrow.mid,control,England,joyaftersorrow,Joy After Sorrow  [Am],3/4,Am,waltz,England
+mid/control/England__JubileeJig.mid,control,England,jubileejig,Trip to the Jubilee,9/8,D,jig,England
+mid/control/England__JuiceOfBarley.mid,control,England,juiceofbarley,Juice of Barley,6/8,Gm,jig,England
+mid/control/England__JuliansJig.mid,control,England,juliansjig,Julian's Jig,6/8,D,,England
+mid/control/England__JustAGoing.mid,control,England,justagoing,Just a Going,C|,D,reel,England
+mid/control/England__Keel_Row_G.mid,control,England,keel_row,Keel Row   [G],4/4,G,hornpipe,England
+mid/control/England__KeyToTheCellar.mid,control,England,keytothecellar,Key to the Cellar   [Em],3/4,Edor,march,England
+mid/control/England__KingstonLacyHouseWaltz.mid,control,England,kingstonlacyhousewaltz,Lovely Nancy      %Tune name,3/4     %Meter,G,,England
+mid/control/England__LS2000.mid,control,England,ls2000,Fandango,6/8,C,jig,England
+mid/control/England__LadiesTriumph.mid,control,England,ladiestriumph,Ladies Triumph  [F],2/4,F,reel,England
+mid/control/England__LeatherLakeHouse.mid,control,England,leatherlakehouse,Leather Lake House,C|,A,reel,England
+mid/control/England__Leaving_of_Liverpool.mid,control,England,leaving_of_liverpool,Leaving of Liverpool  [F],2/2,F,,England
+mid/control/England__Leaving_of_Liverpool_Song-G-32_4W16.mid,control,England,leaving_of_liverpool_song-g-32_4w16,Leaving of Liverpool,2/2,G,,England
+mid/control/England__Leaving_of_Liverpool_Tune.mid,control,England,leaving_of_liverpool_tune,Leaving of Liverpool  [F],2/2,F,,England
+mid/control/England__LilliBurlero.mid,control,England,lilliburlero,Lilli Burlero   [A],6/8,A,,England
+mid/control/England__LilypadIsland.mid,control,England,lilypadisland,Lilypad Island [G],3/4,G,waltz,England
+mid/control/England__Linnea.mid,control,England,linnea,Linnea  [A],3/4,A,waltz,England
+mid/control/England__LongLiveLondon.mid,control,England,longlivelondon,Long Live London,C|,F,,England
+mid/control/England__Lucy_Farrs_Barndance_No1-G-16-4.mid,control,England,lucy_farrs_barndance_no1-g-16-4,Lucy Farr's Barndance No.1,4/4,Gmaj,barndance,England
+mid/control/England__Lymington_Fair.mid,control,England,lymington_fair,Lymington Fair,2/2,Cmin,,England
+mid/control/England__MadRobin.mid,control,England,madrobin,Mad Robin (Bb),C|,Bb,,England
+mid/control/England__MaidPeepedOutTheWindow.mid,control,England,maidpeepedoutthewindow,The Maid Peeped Out the Window,6/8,Gmix,,England
+mid/control/England__MaidenLane.mid,control,England,maidenlane,Maiden Lane   (G),C|,G,march,England
+mid/control/England__MaidsMorris.mid,control,England,maidsmorris,Maids' Morris [C],2/2,C,,England
+mid/control/England__March_18thC.mid,control,England,march_18thc,the World Turned Upside Down   [D],C|,D,march,England
+mid/control/England__March_OccasionalOratorio_D.mid,control,England,march_occasionaloratorio,"March in the Occasional Oratorio,(Melody). BC.48a",C|,D,March,England
+mid/control/England__MarketLass.mid,control,England,marketlass,The Market Lass  [C],2/4,C,,England
+mid/control/England__MendocinoECD.mid,control,England,mendocinoecd,Apley House,C,G,,England
+mid/control/England__MinorSpaniard.mid,control,England,minorspaniard,The Minor Spaniard,6/8,Em,,England
+mid/control/England__MissBakersHornpipeWm015_1.mid,control,England,missbakershornpipewm015_1,Miss Baker's Hornpipe. WM015,4/4,F,Hornpipe,England
+mid/control/England__MissBeatrice.mid,control,England,missbeatrice,Beatrice Hill's Reel,C|,D,reel,England
+mid/control/England__MissSayersAllemande.mid,control,England,misssayersallemande,Miss Sayer's Allemande,2/4,F,,England
+mid/control/England__MisterIsaacsMaggot.mid,control,England,misterisaacsmaggot,Mister Isaac's Maggot,3/2,C,,England
+mid/control/England__MorecambeBay.mid,control,England,morecambebay,Morecambe Bay,6/8,D,,England
+mid/control/England__MorganRattler_1.mid,control,England,morganrattler_1,Morgan Rattler,6/8,D,,England
+mid/control/England__MyLovesARose.mid,control,England,mylovesarose,My Love's a Rose  [Bb],4/4,Bb,reel,England
+mid/control/England__NancysFancy.mid,control,England,nancysfancy,Nancy's Fancy   [C],2/4,C,,England
+mid/control/England__Newcastle.mid,control,England,newcastle,Newcastle  (F),4/4,F,,England
+mid/control/England__Nonesuch.mid,control,England,nonesuch,Nonesuch,C|,C,,England
+mid/control/England__Nonesuch_set.mid,control,England,nonesuch_set,Nonesuch   [Dm],C|,Ddor,,England
+mid/control/England__NuttingGirl.mid,control,England,nuttinggirl,the Nutting Girl [G],4/4,G,,England
+mid/control/England__OrleansBaffled.mid,control,England,orleansbaffled,Orleans Baffled [Bb],3/2,Bb,,England
+mid/control/England__Parkgate.mid,control,England,parkgate,Parkgate,2/4,D,reel,England
+mid/control/England__PaspieMinuet.mid,control,England,paspieminuet,Paspie Minuet,3/4,F,,England
+mid/control/England__PerfectTen.mid,control,England,perfectten,a Perfect Ten [D],C|,D,reel,England
+mid/control/England__PerpetualMotion.mid,control,England,perpetualmotion,Perpetual Motion,6/8,Bb,Jig,England
+mid/control/England__PineNeedles.mid,control,England,pineneedles,Pine Needles  (C),C|,C,reel,England
+mid/control/England__PleasureOfLove.mid,control,England,pleasureoflove,the Pleasure of Love,2/4,A,,England
+mid/control/England__PleasuresOfProvidence.mid,control,England,pleasuresofprovidence,the Pleasures of Providence   [G],6/8,G,jig,England
+mid/control/England__Ponderosa_Pine.mid,control,England,ponderosa_pine,the Ponderosa Pine,3/4,D,,England
+mid/control/England__Portsmouth.mid,control,England,portsmouth,Portsmouth   [F],C|,F,,England
+mid/control/England__PrinceWilliam.mid,control,England,princewilliam,Prince William [F],C|,F,,England
+mid/control/England__QueensDelight.mid,control,England,queensdelight,the Queen's Delight,6/8,G,jig,England
+mid/control/England__QueensJig.mid,control,England,queensjig,the Queen's Jig,6/8,C,,England
+mid/control/England__Quesnay.mid,control,England,quesnay,Quesnay,6/8,G,32-bar jig triple-minor longways,England
+mid/control/England__RG_AbramCircleDance.mid,control,England,rg_abramcircledance,Abram Circle Dance,C|,G,reel,England
+mid/control/England__RG_BasquetteGarlandDance.mid,control,England,rg_basquettegarlanddance,Basquette Garland Dance,4/4,G,hornpipe,England
+mid/control/England__RG_SudburyRose.mid,control,England,rg_sudburyrose,The Sudbury Rose,6/8,Em,,England
+mid/control/England__RG_ThievingJimmy.mid,control,England,rg_thievingjimmy,Thieving Jimmy,6/8,D,,England
+mid/control/England__RandolphFarewell.mid,control,England,randolphfarewell,Randolph Farewell [F],3/4,F,waltz,England
+mid/control/England__RensselaerBogen.mid,control,England,rensselaerbogen,Rensselaer Bogen  [Am],C|,Am,reel,England
+mid/control/England__Rigadoon.mid,control,England,rigadoon,Rigadoon   [C],C,C,,England
+mid/control/England__RowWellYeMariners.mid,control,England,rowwellyemariners,Row Well Ye Mariners,6/8,G,jig,England
+mid/control/England__RowenasWaltz.mid,control,England,rowenaswaltz,Rowena's Waltz,3/4,C,,England
+mid/control/England__RoxburghCastle.mid,control,England,roxburghcastle,Roxburgh Castle (G),4/4,G,hornpipe,England
+mid/control/England__RoyalAlbert.mid,control,England,royalalbert,Royal Albert  [F],6/8,F,,England
+mid/control/England__RumfordAssembly.mid,control,England,rumfordassembly,Rumford Assembly,C,G,,England
+mid/control/England__Russe.mid,control,England,russe,La Russe  [G/D],4/4,G,,England
+mid/control/England__ScartaglenPolka_G.mid,control,England,scartaglenpolka,Scartaglen Polka,2/4,G,polka,England
+mid/control/England__SheWantsAFellow_1.mid,control,England,shewantsafellow_1,She Wants A Fellow,6/8,D,Jig,England
+mid/control/England__ShrewsburyLasses.mid,control,England,shrewsburylasses,Shrewsbury Lasses    (C),C|,C,,England
+mid/control/England__ShropshireLass.mid,control,England,shropshirelass,Shropshire Lass (The),4/4,D,,England
+mid/control/England__SilvertonPolka2_G.mid,control,England,silvertonpolka2,Silverton Polka,2/4,G,polka 64,England
+mid/control/England__SirRogerDeCoverly.mid,control,England,sirrogerdecoverly,Sir Roger de Coverley   [G],9/8,G,,England
+mid/control/England__SmithyHill.mid,control,England,smithyhill,Smithy Hill   [Dm],6/8,Dm,jig,England
+mid/control/England__SoftlyGoodTummas.mid,control,England,softlygoodtummas,"Softly, Good Tummas",C|,F,,England
+mid/control/England__SpaceMan.mid,control,England,spaceman,The Space Man,6/8,G,,England
+mid/control/England__Staines_Morris.mid,control,England,staines_morris,Staines Morris,4/4,Dm,,England
+mid/control/England__StorrersHp.mid,control,England,storrershp,Storrers hornpipe 1    [A],4/4,A,reel,England
+mid/control/England__SunAssembly.mid,control,England,sunassembly,Sun Assembly,2/4,G,,England
+mid/control/France__AnDro1.mid,control,France,andro1,Andro 1,4/4,D,Andro,France
+mid/control/France__AnDro2.mid,control,France,andro2,Andro,C|,Am,,France
+mid/control/France__AnDrosHanterDros.mid,control,France,androshanterdros,An Dros - Hanter Dros,3/4,G,,France
+mid/control/France__An_Dro_9_Bron-Am-32-2.mid,control,France,an_dro_9_bron-am-32-2,An Dro,C,Am,,France
+mid/control/France__AupresDeMaBlonde.mid,control,France,aupresdemablonde,Aupr\`es de ma Blonde,6/8,G,,France
+mid/control/France__BalAMousDurDur.mid,control,France,balamousdurdur,"BAL \`A MOUS, DUR DUR!",3/4,G 0&5,Bourr\'ee \`a trois temps,France
+mid/control/France__BourreeDesDindes.mid,control,France,bourreedesdindes,Bourr\'ee des Dindes  [D],2/4,D,,France
+mid/control/France__BourreeDesMoutons.mid,control,France,bourreedesmoutons,Bourr\'ee des Moutons,C,D,,France
+mid/control/France__Bourree_Infinie.mid,control,France,bourree_infinie,Bour\'ee Infinie   [Am],2/4,Am,bour\'ee 2T,France
+mid/control/France__Bourree_de_Bourdeilles.mid,control,France,bourree_de_bourdeilles,Bour\'ee de Bourdeilles   [Am],2/4,Am,bour\'ee 2T,France
+mid/control/France__Branle_Fosse_aux_Loups.mid,control,France,branle_fosse_aux_loups,le Branle de la Fosse aux Loups [Am],6/8,Am,,France
+mid/control/France__CielDeParis.mid,control,France,cieldeparis,(Sous) le Ciel de Paris,6/8,Dm,waltz,France
+mid/control/France__DansLesAbrisDeParis.mid,control,France,danslesabrisdeparis,Dans les Abris de Paris,3/4,D,waltz,France
+mid/control/France__DrMaia_Am.mid,control,France,drmaia,D'r Maia  [Am],2/4,Am,,France
+mid/control/France__HanterDro1.mid,control,France,hanterdro1,Hanter-dro 1    [G],3/4,G,Hanter-dro,France
+mid/control/France__HanterDro2.mid,control,France,hanterdro2,Hanter dro    [Am],3/4,Am,hanterdro,France
+mid/control/France__JiBiDi.mid,control,France,jibidi,"Ji Bi Di, Ji Bi Da",2/4,F,,France
+mid/control/France__MaitreDeMaison.mid,control,France,maitredemaison,Le Ma\^itre de la Maison,2/4,Dm,,France
+mid/control/France__Marche_des_Cabrettaires.mid,control,France,marche_des_cabrettaires,Marche des Cabrettaires,4/4,G,"march, polka",France
+mid/control/France__Marseillaise.mid,control,France,marseillaise,la Marseillaise,C,G,Alla marcia,France
+mid/control/France__Mazurka_1.mid,control,France,mazurka_1,Mazurka,3/4,G,Mazurka,France
+mid/control/France__PassePiedsDePlaintel.mid,control,France,passepiedsdeplaintel,Passe Pieds de Plaintel,4/4,G,Passe Pieds,France
+mid/control/France__PassePiedsDePloeucSurLie.mid,control,France,passepiedsdeploeucsurlie,Passe Pieds de Ploeuc sur Lie,4/4,G,Passe Pieds,France
+mid/control/France__PassePiedsDeSaintCarreuc.mid,control,France,passepiedsdesaintcarreuc,Passe Pieds de Saint Carreuc,4/4,G,Passe Pieds,France
+mid/control/France__Perigourdine.mid,control,France,perigourdine,P\'erigourdine,4/4,G,Divers,France
+mid/control/France__RubanBleuDeBoqueho.mid,control,France,rubanbleudeboqueho,Ruban Bleu de Boqueho,4/4,G,Avant Deux,France
+mid/control/France__Sandy_MacIntyres_Trip_to_Boston-A-32-4.mid,control,France,sandy_macintyres_trip_to_boston-a-32-4,Sandy MacIntyre's Trip to Boston,4/4,A,,France
+mid/control/France__SecouetteDeBoqueho.mid,control,France,secouettedeboqueho,Secouette de Boqueho,2/4,G,Avant Deux,France
+mid/control/France__ValseMusette.mid,control,France,valsemusette,Valse Musette,3/4,C,waltz,France
+mid/control/France__Valse_Style_Musette.mid,control,France,valse_style_musette,Valse Style Musette,3/4,Dm,waltz,France
+mid/control/France__VieEnRose.mid,control,France,vieenrose,la Vie en Rose,C,C,,France
+mid/control/France__VoluptaValseMusette.mid,control,France,voluptavalsemusette,Volupta (valse musette),3/4,C,,France
+mid/control/France__branle.mid,control,France,branle,7-Takt Branle,7/4,G,Branle,France
+mid/control/Germany__AchWieIstsMoglichDann.mid,control,Germany,achwieistsmoglichdann,"Ach wie ist's m\""oglich dann",2/4,F,,Germany
+mid/control/Germany__AlteKameraden_Bb.mid,control,Germany,altekameraden,Alte Kameraden,C|,D,,Germany
+mid/control/Germany__Beardance.mid,control,Germany,beardance,Bear dance,4/4,Em,,Germany
+mid/control/Germany__BeerBarrelPolka.mid,control,Germany,beerbarrelpolka,Beer Barrel Polka,C|,Bb,polka,Germany
+mid/control/Germany__GedankenSindFrei.mid,control,Germany,gedankensindfrei,Die Gedanken sind frei,3/4,F,,Germany
+mid/control/Germany__GrosserAchter.mid,control,Germany,grosserachter,Gro\sser Achter [Bb],C|,Bb,,Germany
+mid/control/Germany__Heidenroslein.mid,control,Germany,heidenroslein,"Heidenr\""oslein",6/8,F,,Germany
+mid/control/Germany__HorstWesselLied.mid,control,Germany,horstwessellied,Das Horst Wessel Lied,4/4,Bb,,Germany
+mid/control/Germany__IchHattEinenKameraden.mid,control,Germany,ichhatteinenkameraden,Ich hatt' einen Kameraden,4/4,G,,Germany
+mid/control/Germany__LiechtensteinerPolka.mid,control,Germany,liechtensteinerpolka,Liechtensteiner Polka,2/4,F,,Germany
+mid/control/Germany__Polka_BeerBarrel.mid,control,Germany,polka_beerbarrel,Beer Barrel Polka,C|,Bb,polka,Germany
+mid/control/Germany__Polka_GrueziWohl.mid,control,Germany,polka_grueziwohl,"Gruezi wohl, Frau Stirnima!",C|4,F,"polka, shottish",Germany
+mid/control/Germany__Polka_Gsatzlig1.mid,control,Germany,polka_gsatzlig1,Gsatzlig (C inst.),2/4,F,polka,Germany
+mid/control/Germany__Polka_Liechtensteiner.mid,control,Germany,polka_liechtensteiner,Liechtensteiner Polka,2/4,F,,Germany
+mid/control/Germany__Polka_Zigeuner.mid,control,Germany,polka_zigeuner,Zigeuner Polka,2/4,F,polka,Germany
+mid/control/Germany__Saulocker.mid,control,Germany,saulocker,Saulocker,3+4/4,Eb,Zwiefacher,Germany
+mid/control/Germany__Schneewalzer-v1.mid,control,Germany,schneewalzer-v1,Schneewalzer,3/4,C,waltz,Germany
+mid/control/Germany__Schneewalzer-v2.mid,control,Germany,schneewalzer-v2,Schneewalzer,3/4,C,waltz,Germany
+mid/control/Germany__Schwartzerdener.mid,control,Germany,schwartzerdener,Schwartzerdener [Bb],3/4,Bb,waltz,Germany
+mid/control/Germany__SomewhereMyLove.mid,control,Germany,somewheremylove,"Somewhere, My Love",6/8,G,,Germany
+mid/control/Germany__Suesserl.mid,control,Germany,suesserl,"S\""usserl",23/44,F,zwiefacher,Germany
+mid/control/Germany__Tiroler_Polka-v1.mid,control,Germany,tiroler_polka-v1,Tiroler Polka,2/4,C,polka,Germany
+mid/control/Germany__Tiroler_Polka-v2.mid,control,Germany,tiroler_polka-v2,Tiroler Polka,2/4,C,polka,Germany
+mid/control/Germany__Waltz_Adas.mid,control,Germany,waltz_adas,Ada's Waltz,3/4,Gm,,Germany
+mid/control/Germany__Waltz_Anniversary.mid,control,Germany,waltz_anniversary,Anniversary Waltz    [Gm],3/4,Gm,Waltz,Germany
+mid/control/Germany__Waltz_GertrudesTraum.mid,control,Germany,waltz_gertrudestraum,Gertrudes Traum,3/4,Bb,waltz,Germany
+mid/control/Germany__Waltz_SomewhereMyLove.mid,control,Germany,waltz_somewheremylove,"Somewhere, My Love",6/8,C,,Germany
+mid/control/Germany__Wiegenlied.mid,control,Germany,wiegenlied,Wiegenlied,3/4,Eb,,Germany
+mid/control/Germany__Wintergruen.mid,control,Germany,wintergruen,"Wintergr\""un",2+3/4,F,zwiefacher,Germany
+mid/control/Germany__ZW_Finker.mid,control,Germany,zw_finker,Zwiefacher: Der Finker,none,F,zwiefacher,Germany
+mid/control/Germany__ZW_Habervogl.mid,control,Germany,zw_habervogl,,23/4,F,zwiefacher,Germany
+mid/control/Germany__ZW_Zimmermo.mid,control,Germany,zw_zimmermo,,34/44,Bb,,Germany
+mid/control/Germany__Zwiefach.mid,control,Germany,zwiefach,A oanzigs Hendl,23/44,Ab,zwiefacher,Germany
+mid/control/Ireland_Boyne_Water__Boyne_Water-AK_OIRM-Em-32-2.mid,control,Ireland,boyne_water-ak_oirm-em-32-2,Boyne Water [1],C,E Minor,,Ireland_Boyne_Water
+mid/control/Ireland_Boyne_Water__Boyne_Water-Aird-AM2-Em-32-2.mid,control,Ireland,boyne_water-aird-am2-em-32-2,Boyne Water,C,E minor,Reel,Ireland_Boyne_Water
+mid/control/Ireland_Boyne_Water__Boyne_Water-FON_1_1850-Am-16-4.mid,control,Ireland,boyne_water-fon_1_1850-am-16-4,The Boyne Water,C,ADor,,Ireland_Boyne_Water
+mid/control/Ireland_Boyne_Water__Boyne_Water-HUTB-D-24-2.mid,control,Ireland,boyne_water-hutb-d-24-2,BOYNE WATER,C,D,,Ireland_Boyne_Water
+mid/control/Ireland_Boyne_Water__Boyne_Water-JT_GftF-Em-32-2.mid,control,Ireland,boyne_water-jt_gftf-em-32-2,the Boyne Water.,C|,Em,,Ireland_Boyne_Water
+mid/control/Ireland_Boyne_Water__Boyne_Water-ON1850-Am-16-3.mid,control,Ireland,boyne_water-on1850-am-16-3,the Boyne Water   #2,C,Ador,"air, march",Ireland_Boyne_Water
+mid/control/Ireland_Boyne_Water__Boyne_Water-ON1850-Am-16-4.mid,control,Ireland,boyne_water-on1850-am-16-4,the Boyne Water,C,Ador,"air, march",Ireland_Boyne_Water
+mid/control/Ireland_Boyne_Water__Boyne_Water-ON1850_VB-Am-16-4.mid,control,Ireland,boyne_water-on1850_vb-am-16-4,"""The Boyne Water""       (air)       0260",C,G,,Ireland_Boyne_Water
+mid/control/Ireland_Boyne_Water__Boyne_Water_5-Em-32-2.mid,control,Ireland,boyne_water_5-em-32-2,Boyne Water,C,Em,Reel,Ireland_Boyne_Water
+mid/control/Ireland_Boyne_Water__Boyne_Water_6-Em-16-3.mid,control,Ireland,boyne_water_6-em-16-3,The Boyne Water,2/4,D,,Ireland_Boyne_Water
+mid/control/Ireland_Boyne_Water__Boyne_Water_ERM2-Am-24-2.mid,control,Ireland,boyne_water_erm2-am-24-2,BOYNE WATER,C|,Am,,Ireland_Boyne_Water
+mid/control/Ireland_Boyne_Water__Boyne_Water_FON_1850-Am-16-4.mid,control,Ireland,boyne_water_fon_1850-am-16-4,the Boyne Water,C,Ador,"air, march",Ireland_Boyne_Water
+mid/control/Ireland_Boyne_Water__King_William_Crossed_Boyne_Water-VM_RHu-Am-32-4.mid,control,Ireland,king_william_crossed_boyne_water-vm_rhu-am-32-4,King William Crossed Boyne Water. RHu.052,2/4,A minor,,Ireland_Boyne_Water
+mid/control/Ireland_Carolans_Concerto__20464_Carolans_Concerto.mid,control,Ireland,20464_carolans_concerto,CAROLAN'S CONCERTO,2/4,D,,Ireland_Carolans_Concerto
+mid/control/Ireland_Carolans_Concerto__CarolansConcerto.mid,control,Ireland,carolansconcerto,Carolan's Concerto,2/4,D,march,Ireland_Carolans_Concerto
+mid/control/Ireland_Carolans_Concerto__Carolans_Concerto_1.mid,control,Ireland,carolans_concerto_1,Carolan's Concerto,C,D,planxty,Ireland_Carolans_Concerto
+mid/control/Ireland_Carolans_Concerto__Carolans_Concerto_24-D-32-4.mid,control,Ireland,carolans_concerto_24-d-32-4,Carolan's Concerto,C,D,planxty,Ireland_Carolans_Concerto
+mid/control/Ireland_Carolans_Concerto__Carolans_Concerto_3004-D-64-8.mid,control,Ireland,carolans_concerto_3004-d-64-8,Carolan's Concerto,4/4,D,March,Ireland_Carolans_Concerto
+mid/control/Ireland_Carolans_Concerto__Carolans_Concerto_BR-D-64-8.mid,control,Ireland,carolans_concerto_br-d-64-8,Carolan's Concerto,4/4,D,reel,Ireland_Carolans_Concerto
+mid/control/Ireland_Carolans_Concerto__OCarolansConcerto.mid,control,Ireland,ocarolansconcerto,O'Carolan's Concerto,2/4,D,,Ireland_Carolans_Concerto
+mid/control/Ireland_Carolans_Concerto__OCarolans_Concerto-D-64-4.mid,control,Ireland,ocarolans_concerto-d-64-4,O'Carolan's Concerto,2/4,D,reel,Ireland_Carolans_Concerto
+mid/control/Ireland_Carolans_Concerto__OCarolans_Concerto-D-64-8.mid,control,Ireland,ocarolans_concerto-d-64-8,O'Carolan's Concerto,2/4,D,reel,Ireland_Carolans_Concerto
+mid/control/Ireland_Carolans_Concerto__OCarolans_Concerto_EF-D-64-8.mid,control,Ireland,ocarolans_concerto_ef-d-64-8,O'Carolan's Concerto,4/4,D,,Ireland_Carolans_Concerto
+mid/control/Ireland_Carolans_Concerto__OCarolans_Concerto_VB-D-64-4.mid,control,Ireland,ocarolans_concerto_vb-d-64-4,"""O'Carolan's Concerto""  (Mrs. Power)        0633",2/4,D,,Ireland_Carolans_Concerto
+mid/control/Ireland_Carolans_Concerto__OCarolans_Concerto_kirby-D-64-8.mid,control,Ireland,ocarolans_concerto_kirby-d-64-8,O'Carolan's Concerto,4/4,D,,Ireland_Carolans_Concerto
+mid/control/Ireland_General_Guinness__General_Guinness-C-16-1.mid,control,Ireland,general_guinness-c-16-1,General Guinness   [C],2/4,C,song,Ireland_General_Guinness
+mid/control/Ireland_General_Guinness__General_Guinness-D-16-1.mid,control,Ireland,general_guinness-d-16-1,General Guinness   [D],2/4,D,song,Ireland_General_Guinness
+mid/control/Ireland_General_Guinness__General_Guinness-F-16-1.mid,control,Ireland,general_guinness-f-16-1,General Guinness   [F],2/4,F,song,Ireland_General_Guinness
+mid/control/Ireland_General_Guinness__General_Guinness-G-16-1.mid,control,Ireland,general_guinness-g-16-1,General Guinness   [G],2/4,G,song,Ireland_General_Guinness
+mid/control/Ireland_General_Guinness__General_Guinness-G-16-4w8W16.mid,control,Ireland,general_guinness-g-16-4w8w16,General Guinness,2/4,G,song,Ireland_General_Guinness
+mid/control/Ireland_Glen_Road_To_Carrick__GlenRoadToCarrick.mid,control,Ireland,glenroadtocarrick,the Glen Road to Carrick,C|,D,,Ireland_Glen_Road_To_Carrick
+mid/control/Ireland_Glen_Road_To_Carrick__Glen_Road_To_Carrick.mid,control,Ireland,glen_road_to_carrick,Glen Road to Carrick,C,D Mixolydian,,Ireland_Glen_Road_To_Carrick
+mid/control/Ireland_Glen_Road_To_Carrick__Glen_Road_To_Carrick_TSO_1-D-48-7.mid,control,Ireland,glen_road_to_carrick_tso_1-d-48-7,the Glen Road To Carrick,4/4,Dmix,reel,Ireland_Glen_Road_To_Carrick
+mid/control/Ireland_Glen_Road_To_Carrick__Glen_Road_to_Carrick_The.mid,control,Ireland,glen_road_to_carrick_the,"Glen Road to Carrick, The",C|,Dmix,reel,Ireland_Glen_Road_To_Carrick
+mid/control/Ireland_Glen_Road_To_Carrick__Glen_Road_to_Carrick_The_1.mid,control,Ireland,glen_road_to_carrick_the_1,"Glen Road to Carrick, The",4/4,D,Reel,Ireland_Glen_Road_To_Carrick
+mid/control/Ireland_Glen_Road_To_Carrick__Glen_Road_to_Carrick_The_2.mid,control,Ireland,glen_road_to_carrick_the_2,"Glen Road to Carrick, The",C|,Dmix,reel,Ireland_Glen_Road_To_Carrick
+mid/control/Ireland_Glen_Road_To_Carrick__Glen_Road_to_Carrick_The_3.mid,control,Ireland,glen_road_to_carrick_the_3,"Glen Road to Carrick, The",4/4,D,Reel,Ireland_Glen_Road_To_Carrick
+mid/control/Ireland_Rambling_Rover__Rambling_Rover-C-32-8w16.mid,control,Ireland,rambling_rover-c-32-8w16,the Rambling Rover,6/8,C,song,Ireland_Rambling_Rover
+mid/control/Ireland_Rambling_Rover__Rambling_Rover-G-32-2.mid,control,Ireland,rambling_rover-g-32-2,"Rambling Rover, The",6/8,G,song,Ireland_Rambling_Rover
+mid/control/Ireland_Rambling_Rover__Rambling_Rover-G-32-8w16.mid,control,Ireland,rambling_rover-g-32-8w16,"Rambling Rover, The",6/8,G,song,Ireland_Rambling_Rover
+mid/control/Ireland_Rambling_Rover__Rambling_Rover_hi-C-32-4.mid,control,Ireland,rambling_rover_hi-c-32-4,the Rambling Rover   [C],6/8,C,song,Ireland_Rambling_Rover
+mid/control/Ireland_Stage_Hornpipe__Stage_Hornpipe_ArmittMS-F-32-3.mid,control,Ireland,stage_hornpipe_armittms-f-32-3,The Stage Hornpipe,2/2,F major,,Ireland_Stage_Hornpipe
+mid/control/Ireland_Stage_Hornpipe__Stage_Hornpipe_PG-G-32-4.mid,control,Ireland,stage_hornpipe_pg-g-32-4,"Stage Hornpipe, The",C|,G,hornpipe,Ireland_Stage_Hornpipe
+mid/control/Ireland_Stage_Hornpipe__Stage_Hornpipe_PM-Stage_Hornpipe_PM-G-32-4.mid,control,Ireland,stage_hornpipe_pm-stage_hornpipe_pm-g-32-4,The Stage Hornpipe,C|,G,Hornpipe,Ireland_Stage_Hornpipe
+mid/control/Ireland_Stage_Hornpipe__Stage_Hornpipe_RW-A-32-4.mid,control,Ireland,stage_hornpipe_rw-a-32-4,"Stage Hornpipe (#327), A",2/4,A,Hornpipe,Ireland_Stage_Hornpipe
+mid/control/Ireland_Stage_Hornpipe__Stage_Hornpipe_RW_ON-A-32-4.mid,control,Ireland,stage_hornpipe_rw_on-a-32-4,"Stage Hornpipe (#327), A",2/4,A,Hornpipe,Ireland_Stage_Hornpipe
+mid/control/Ireland__BakerWithTheTenPoundFiddle_1.mid,control,Ireland,bakerwiththetenpoundfiddle_1,The Baker with the Ten Pound Fiddle,4/4,A,reel,Ireland
+mid/control/Ireland__Bridget_OMalley_4.mid,control,Ireland,bridget_omalley_4,Bridget O'Malley   [C],3/4,C,waltz,Ireland
+mid/control/Ireland__CarolansQuarrelWithTheLandlady.mid,control,Ireland,carolansquarrelwiththelandlady,Carolan's Quarrel with the Landlady,6/8,G,Air,Ireland
+mid/control/Ireland__ChristmasEve.mid,control,Ireland,christmaseve,Christmas Eve,C|,D,reel,Ireland
+mid/control/Ireland__Dan_Breens.mid,control,Ireland,dan_breens,Dan Breen's / The Humours of Ballinahinch,C|,Ador,reel,Ireland
+mid/control/Ireland__Danny_Boy.mid,control,Ireland,danny_boy,Danny Boy    [A],C,A,air,Ireland
+"mid/control/Ireland__Do_You_Love_an_Apple-G,D-16-7w11.mid",control,Ireland,"do_you_love_an_apple-g,d-16-7w11",Do You Love An Apple   [G],3/4,G,waltz,Ireland
+mid/control/Ireland__Eddie_Kellys_Jig.mid,control,Ireland,eddie_kellys_jig,Eddie Kelly's Jig No. 1,6/8,Edor,double jig,Ireland
+mid/control/Ireland__Egans_Johnnys_Polka.mid,control,Ireland,egans_johnnys_polka,Egan's Polka,2/4,D,polka,Ireland
+mid/control/Ireland__Fairy_Reel.mid,control,Ireland,fairy_reel,The Fairy Reel,4/4,G,Reel,Ireland
+mid/control/Ireland__General_Guinness.mid,control,Ireland,general_guinness,General Guinness,2/4,G,song,Ireland
+mid/control/Ireland__HasteToTheWedding_D.mid,control,Ireland,hastetothewedding,HASTE TO THE WEDDING,6/8,D,jig,Ireland
+mid/control/Ireland__IrishWasherwoman_G.mid,control,Ireland,irishwasherwoman,IRISH WASHERWOMAN,6/8,G,jig,Ireland
+mid/control/Ireland__Judys_FatherKellys.mid,control,Ireland,judys_fatherkellys,Judy's Reel,C|,D,,Ireland
+mid/control/Ireland__Londonderry_Air.mid,control,Ireland,londonderry_air,Londonderry Air    (F),C,F,,Ireland
+mid/control/Ireland__LongNote.mid,control,Ireland,longnote,Long Note,12/8,Dmix,Slide,Ireland
+mid/control/Ireland__Lucys_Waltz_EC-G-32-4.mid,control,Ireland,lucys_waltz_ec-g-32-4,Lucy's Waltz,3/4,G,waltz,Ireland
+mid/control/Ireland__MorganMagan.mid,control,Ireland,morganmagan,Morgan Magan   [D],2/4,D,reel,Ireland
+mid/control/Ireland__Nation_Once_Again.mid,control,Ireland,nation_once_again,A Nation Once Again,C,G,,Ireland
+mid/control/Ireland__NightingaleJ.mid,control,Ireland,nightingalej,The Nightingale,6/8,Ador,jig,Ireland
+mid/control/Ireland__PigeonOnTheGate.mid,control,Ireland,pigeononthegate,Pigeon on the Gate,C|,EDor,,Ireland
+mid/control/Ireland__SalamancaReel.mid,control,Ireland,salamancareel,The Salamanca Reel,C|,D,reel,Ireland
+mid/control/Ireland__SilverSpire.mid,control,Ireland,silverspire,the Silver Spire,4/4,D,Reel,Ireland
+mid/control/Ireland__Wild_Rover.mid,control,Ireland,wild_rover,The Wild Rover    [C],3/4,C,waltz,Ireland
+mid/control/Ireland__air.mid,control,Ireland,air,Amazing Grace,9/8,G,,Ireland
+mid/control/Ireland__hornpipe.mid,control,Ireland,hornpipe,the Slide Schottische,4/4,G,Hornpipe,Ireland
+mid/control/Ireland__jig.mid,control,Ireland,jig,Kitty McGee,6/8,D,,Ireland
+mid/control/Ireland__march.mid,control,Ireland,march,All The Way To Galway,4/4,D,,Ireland
+mid/control/Ireland__reel.mid,control,Ireland,reel,The Abbey Reel,C|,Gm,,Ireland
+mid/control/Ireland__session.mid,control,Ireland,session,All Around the World,4/4,D,reel,Ireland
+mid/control/Ireland__shottish.mid,control,Ireland,shottish,Siamsa Beirte,4/4,F,"shottish, hornpipe",Ireland
+mid/control/Ireland__slipjig.mid,control,Ireland,slipjig,Another Jig Will Do,9/8,D,slipjig,Ireland
+mid/control/Ireland__song.mid,control,Ireland,song,A mother's love is a blessing,3/4,D,,Ireland
+mid/control/Ireland__waltz.mid,control,Ireland,waltz,A mother's love is a blessing,3/4,D,,Ireland
+mid/control/Ireland_air__AmazingGrace.mid,control,Ireland,amazinggrace,Amazing Grace,9/8,G,,Ireland_air
+mid/control/Ireland_air__AmhrAnNaLeabharTheSongOfTheBooks.mid,control,Ireland,amhrannaleabharthesongofthebooks,Amhr\'an Na Leabhar (The Song of the Books),4/4,Edor,,Ireland_air
+mid/control/Ireland_air__AmhranNaLeabhar_1.mid,control,Ireland,amhrannaleabhar_1,Amhr\'an Na Leabhar,4/4,Edor,,Ireland_air
+mid/control/Ireland_air__AmhranNaLeabhar_2.mid,control,Ireland,amhrannaleabhar_2,Amhr\'an Na Leabhar,4/4,Edor,,Ireland_air
+mid/control/Ireland_air__AmhranNaLeabhar_3.mid,control,Ireland,amhrannaleabhar_3,Amhran Na Leabhar,4/4,Edor,,Ireland_air
+mid/control/Ireland_air__AnnieLaurie.mid,control,Ireland,annielaurie,Annie Laurie,C,D,air,Ireland_air
+mid/control/Ireland_air__BattleCryOfMunster_Em.mid,control,Ireland,battlecryofmunster,Rosc Catha na Mumhan (The Battle Cry of Munster),4/4,E Dorian,,Ireland_air
+mid/control/Ireland_air__Blackthorn_Draigheann_A.mid,control,Ireland,blackthorn_draigheann,an Draigheann,none,A,Air,Ireland_air
+mid/control/Ireland_air__BlindMary.mid,control,Ireland,blindmary,Blind Mary,2/4,D,air,Ireland_air
+mid/control/Ireland_air__Blind_Mary_2-D-16-2.mid,control,Ireland,blind_mary_2-d-16-2,Blind Mary,2/4,D,,Ireland_air
+mid/control/Ireland_air__BonnanBuidhe_1.mid,control,Ireland,bonnanbuidhe_1,"Yellow Bittern, The",C,C,air,Ireland_air
+mid/control/Ireland_air__Boolavogue-G-32-4.mid,control,Ireland,boolavogue-g-32-4,Youghal Harbour,3/4,G,"song, air, waltz",Ireland_air
+mid/control/Ireland_air__BreezeFromScotlandWillBringMyLove_1.mid,control,Ireland,breezefromscotlandwillbringmylove_1,The Breeze from Scotland Will Bring My Love,3/4,F,air,Ireland_air
+mid/control/Ireland_air__CaptainOKane_G.mid,control,Ireland,captainokane,Captain O'Kane,6/8,G,"air, waltz",Ireland_air
+mid/control/Ireland_air__CarolansDream_1.mid,control,Ireland,carolansdream_1,Carolan's Dream,4/4,C,,Ireland_air
+mid/control/Ireland_air__CelticLament_F.mid,control,Ireland,celticlament,Celtic Lament,C,F,air,Ireland_air
+mid/control/Ireland_air__CharlotteHill_Dm.mid,control,Ireland,charlottehill,Charlotte Hill,6/8,Dm,slow air,Ireland_air
+mid/control/Ireland_air__Christmas_Eve_ON_3.mid,control,Ireland,christmas_eve_on_3,Christmas Eve,C,G,air,Ireland_air
+mid/control/Ireland_air__Cliffs_of_Duneen-D-16-2.mid,control,Ireland,cliffs_of_duneen-d-16-2,The Cliffs Of Dooneen,3/4,Dmix,waltz,Ireland_air
+mid/control/Ireland_air__Cliffs_of_Duneen-D-17-2.mid,control,Ireland,cliffs_of_duneen-d-17-2,The Cliffs Of Dooneen,3/4,Dmix,waltz,Ireland_air
+mid/control/Ireland_air__CradleSong.mid,control,Ireland,cradlesong,The Cradle Song,C,A,air,Ireland_air
+mid/control/Ireland_air__CrestedHens.mid,control,Ireland,crestedhens,Crested Hens,3/4,D,Air,Ireland_air
+mid/control/Ireland_air__Crow_In_Sun-F-32-2.mid,control,Ireland,crow_in_sun-f-32-2,the Crow In Sun,4/4,F,Slow Air,Ireland_air
+mid/control/Ireland_air__CumhEaspuicEarraGhaeidheal.mid,control,Ireland,cumheaspuicearraghaeidheal,Cumh Easpuic Earra-ghaeidheal,6/4,DMix,,Ireland_air
+mid/control/Ireland_air__DeathOfStakerWallace1.mid,control,Ireland,deathofstakerwallace1,Death of Staker Wallace [1],3/4,G,,Ireland_air
+"mid/control/Ireland_air__Derry_Air-F,G-16-4w16.mid",control,Ireland,"derry_air-f,g-16-4w16",Danny Boy,4/4,F,,Ireland_air
+mid/control/Ireland_air__Dochas.mid,control,Ireland,dochas,Dochas,4/4,G,air,Ireland_air
+mid/control/Ireland_air__DomOicheUdIMbeithil_1.mid,control,Ireland,domoicheudimbeithil_1,Dom Oiche Ud I mBeithil,3/4,D,air,Ireland_air
+mid/control/Ireland_air__DownTheHill_1.mid,control,Ireland,downthehill_1,Down the Hill,6/8,Ador,,Ireland_air
+mid/control/Ireland_air__FairyQueen_D.mid,control,Ireland,fairyqueen,The Fairy Queen,C,D,"reel, hornpipe",Ireland_air
+mid/control/Ireland_air__Farewell_To_Whiskey-G-32-4.mid,control,Ireland,farewell_to_whiskey-g-32-4,Farewell To Whiskey,C,G,air,Ireland_air
+mid/control/Ireland_air__ForErinIdNotTellHerName_D.mid,control,Ireland,forerinidnottellhername,For Erin I'd Not Tell Her Name,4/4,D,slow air,Ireland_air
+mid/control/Ireland_air__For_Ireland_I_Wont_Say_Her_Name-A--.mid,control,Ireland,for_ireland_i_wont_say_her_name-a--,"For Ireland, I Won't Say Her Name    [A]",3/4,A,air,Ireland_air
+mid/control/Ireland_air__For_Ireland_I_Wont_Say_Her_Name-D--.mid,control,Ireland,for_ireland_i_wont_say_her_name-d--,"For Ireland, I Won't Say Her Name    [D]",3/4,D,air,Ireland_air
+mid/control/Ireland_air__For_Ireland_I_Wont_Say_Her_Name-G--.mid,control,Ireland,for_ireland_i_wont_say_her_name-g--,"For Ireland, I Won't Say Her Name    [G]",3/4,G,air,Ireland_air
+mid/control/Ireland_air__GiveMeYourHand.mid,control,Ireland,givemeyourhand,Give Me Your Hand,6/8,G,"air, waltz",Ireland_air
+mid/control/Ireland_air__GiveMeYourHand_1.mid,control,Ireland,givemeyourhand_1,Give Me Your Hand,3/4,G Major,,Ireland_air
+mid/control/Ireland_air__GreenHillsOfTyrolR.mid,control,Ireland,greenhillsoftyrolr,"Green Hills of Tyrol, The",C|,G,reel,Ireland_air
+mid/control/Ireland_air__GreenLinnet.mid,control,Ireland,greenlinnet,The Green Linnet,none,AMix,,Ireland_air
+mid/control/Ireland_air__Hector_the_Hero_original-A-16-4.mid,control,Ireland,hector_the_hero_original-a-16-4,Hector the Hero   (original)   [A],6/8,A,"lament, air",Ireland_air
+mid/control/Ireland_air__Hector_the_Hero_original-A-16-6.mid,control,Ireland,hector_the_hero_original-a-16-6,Hector the Hero   (original)   [A],6/8,A,"lament, air",Ireland_air
+mid/control/Ireland_air__HillsOfLorne.mid,control,Ireland,hillsoflorne,the Hills of Lorne,C,D,air,Ireland_air
+mid/control/Ireland_air__How_can_we_abstain_from_Whisky_SS-G-16-2.mid,control,Ireland,how_can_we_abstain_from_whisky_ss-g-16-2,How can we abstain from Whisky,6/8,G,"air, jig",Ireland_air
+mid/control/Ireland_air__HymnForAmerica_1.mid,control,Ireland,hymnforamerica_1,Hymn for America,3/4,C,,Ireland_air
+mid/control/Ireland_air__IHaveABonnetTrimmedWithBlue.mid,control,Ireland,ihaveabonnettrimmedwithblue,I have a bonnet trimmed with blue,2/4,D,,Ireland_air
+mid/control/Ireland_air__If_I_Was_A_Blackbird_1.mid,control,Ireland,if_i_was_a_blackbird_1,If I Was A Blackbird   [D],3/4,D,waltz,Ireland_air
+"mid/control/Ireland_air__If_I_Was_a_Blackbird-Bm,Csm-32-2w.mid",control,Ireland,"if_i_was_a_blackbird-bm,csm-32-2w",If I Was A Blackbird   [Dm],3/4,Dmin,waltz,Ireland_air
+"mid/control/Ireland_air__If_I_Was_a_Blackbird-Dm,Bm,Csm-32-2w.mid",control,Ireland,"if_i_was_a_blackbird-dm,bm,csm-32-2w",If I Were a Blackbird    [Dm] (high),C,Em,song,Ireland_air
+mid/control/Ireland_air__In_Dispraise_of_Whisky_SS-G-24-3.mid,control,Ireland,in_dispraise_of_whisky_ss-g-24-3,In dispraise of Whisky,9/8,G,"air, slip-jig",Ireland_air
+mid/control/Ireland_air__Inisheer.mid,control,Ireland,inisheer,Inisheer,3/4,G,,Ireland_air
+mid/control/Ireland_air__Inisheer_1.mid,control,Ireland,inisheer_1,Inisheer,3/4,G,,Ireland_air
+mid/control/Ireland_air__IrishHoHoane.mid,control,Ireland,irishhohoane,the Irish Ho-Hoane,3/4,DDor,,Ireland_air
+mid/control/Ireland_air__Island_of_the_Woods-D-32-3.mid,control,Ireland,island_of_the_woods-d-32-3,The Island of Woods,4/4,D,reel,Ireland_air
+mid/control/Ireland_air__KingOfTheFairies.mid,control,Ireland,kingofthefairies,"King of the Fairies, The",C|,Edor,set dance,Ireland_air
+mid/control/Ireland_air__KitOConnorsReelBobbyCaseyVersion.mid,control,Ireland,kitoconnorsreelbobbycaseyversion,My Love is Fair and Handsome,4/4,A,reel,Ireland_air
+mid/control/Ireland_air__KittyTyrrell_D.mid,control,Ireland,kittytyrrell,Kitty Tyrrell,3/4,D,Air,Ireland_air
+mid/control/Ireland_air__LamentForTheBishopOfArgyll.mid,control,Ireland,lamentforthebishopofargyll,Cumh Easpuic Earra-ghaeidheal,6/4,DMix,,Ireland_air
+mid/control/Ireland_air__LochaberNoMore_1.mid,control,Ireland,lochabernomore_1,Lochaber No More,3/4,G,,Ireland_air
+"mid/control/Ireland_air__Londonderry_Air-F,G-16-4w16.mid",control,Ireland,"londonderry_air-f,g-16-4w16",Danny Boy,4/4,F,,Ireland_air
+mid/control/Ireland_air__Londonderry_Air_JRoss_3V-Eb-16-4.mid,control,Ireland,londonderry_air_jross_3v-eb-16-4,Londonderry Air [Eb],C,Eb,,Ireland_air
+mid/control/Ireland_air__Londonderry_Air_JRoss_3V-F-16-4.mid,control,Ireland,londonderry_air_jross_3v-f-16-4,Londonderry Air    (F),C,F,,Ireland_air
+mid/control/Ireland_air__Londonderry_Air_JRoss_3V-G-16-4.mid,control,Ireland,londonderry_air_jross_3v-g-16-4,Londonderry Air (G),C,G,,Ireland_air
+mid/control/Ireland_air__Lord_Mayo_1.mid,control,Ireland,lord_mayo_1,Lord Mayo,C,G Dorian,,Ireland_air
+mid/control/Ireland_air__MaidOfCulmore.mid,control,Ireland,maidofculmore,the Maid of Culmore,3/4,Am,waltz,Ireland_air
+mid/control/Ireland_air__ManhattanAir_1.mid,control,Ireland,manhattanair_1,Manhattan Air,2/4,Am,slow air,Ireland_air
+mid/control/Ireland_air__MartinWynnesNo3_2.mid,control,Ireland,martinwynnesno3_2,Martin Wynne's No. 3 (Dervish's setting),C|,G,,Ireland_air
+mid/control/Ireland_air__MikeHobansAir_1.mid,control,Ireland,mikehobansair_1,Mike Hoban's Air,3/4,ADor,Air,Ireland_air
+mid/control/Ireland_air__MissMurphy.mid,control,Ireland,missmurphy,Miss Murphy,4/4,C,,Ireland_air
+mid/control/Ireland_air__MnaNaHEireann.mid,control,Ireland,mnanaheireann,Mna na h-Eireann,4/4,G,Air,Ireland_air
+mid/control/Ireland_air__Mo_Ghile_Mear.mid,control,Ireland,mo_ghile_mear,Mo Ghile Mear   [A],4/4,A,air,Ireland_air
+mid/control/Ireland_air__MonksJigThe.mid,control,Ireland,monksjigthe,Sonny Brogan's #1,6/8,Ador,jig,Ireland_air
+mid/control/Ireland_air__MyLaganLove.mid,control,Ireland,mylaganlove,My Lagan Love,3/4,GMix,Air,Ireland_air
+mid/control/Ireland_air__MyLily_1.mid,control,Ireland,mylily_1,My Lily,3/4,A,air,Ireland_air
+mid/control/Ireland_air__NeansaiMhiLeGra.mid,control,Ireland,neansaimhilegra,Neansa\'i Mh\'ile Gr\'a,6/4,G,,Ireland_air
+mid/control/Ireland_air__NewYearsSong_1.mid,control,Ireland,newyearssong_1,New Year's Song,6/8,G,air,Ireland_air
+mid/control/Ireland_air__NothingElse_1.mid,control,Ireland,nothingelse_1,Nothing Else,6/8,D,,Ireland_air
+mid/control/Ireland_air__OCarolansWelcome.mid,control,Ireland,ocarolanswelcome,O'Carolan's Welcome,3/4,Am,waltz,Ireland_air
+mid/control/Ireland_air__PaistinFionnAir.mid,control,Ireland,paistinfionnair,An Pa\'isti\'n Fionn (air),3/4,D,air,Ireland_air
+mid/control/Ireland_air__PaistinFionnHp.mid,control,Ireland,paistinfionnhp,An Paistin Fionn,4/4,D,"air, hornpipe",Ireland_air
+mid/control/Ireland_air__PaistinFionnWaltz.mid,control,Ireland,paistinfionnwaltz,An Pa\'isti\'n Fionn (Waltz variant),3/4,D,waltz,Ireland_air
+mid/control/Italy__2016FH_Italian.mid,control,Italy,2016fh_italian,"Arrivederci, Roma   [G]",C|,G,,Italy
+mid/control/Italy__2017NEFFA_Italian.mid,control,Italy,2017neffa_italian,"Arrivederci, Roma   [G]",C|,G,,Italy
+mid/control/Italy__20180504_CGaRC.mid,control,Italy,20180504_cgarc,"Arrivederci, Roma   [G]",C|,G,,Italy
+mid/control/Italy__2022_NEFFA_Italian_C.mid,control,Italy,2022_neffa_italian,"Arrivederci, Roma   [G]",C|,G,,Italy
+mid/control/Italy__AnemaECore.mid,control,Italy,anemaecore,Anema e Core,C|,G,,Italy
+mid/control/Italy__ArrivederciRoma.mid,control,Italy,arrivederciroma,"Arrivederci, Roma   [G]",C|,G,,Italy
+mid/control/Italy__BellaLavanderina.mid,control,Italy,bellalavanderina,la Bella Lavanderina,6/8,D,"tarantella, jig",Italy
+"mid/control/Italy__BellaRagazza-C,D-32-4.mid",control,Italy,"bellaragazza-c,d-32-4",Bella Ragazza   [C],3/4,C,,Italy
+"mid/control/Italy__BellaRagazza-G,A,C,D-32-4.mid",control,Italy,"bellaragazza-g,a,c,d-32-4",Bella Ragazza   [G],3/4,G,,Italy
+"mid/control/Italy__BellaRagazza-G,A-32-4.mid",control,Italy,"bellaragazza-g,a-32-4",Bella Ragazza   [G],3/4,G,,Italy
+mid/control/Italy__CanzoneDellAmore.mid,control,Italy,canzonedellamore,La canzone dell'amore,3/4,Gm,,Italy
+mid/control/Italy__CaroNomeRigoletto.mid,control,Italy,caronomerigoletto,Caro Nome Rigoletto,4/4,Eb,,Italy
+mid/control/Italy__CeLaLunaMezzoMare.mid,control,Italy,celalunamezzomare,C'\'e la Luna Mezzo Mare   [G],6/8,G,"jig, tarantella",Italy
+mid/control/Italy__CiaoCiaoBambina.mid,control,Italy,ciaociaobambina,"Ciao, Ciao, Bambina   [C]",C|,C,,Italy
+mid/control/Italy__CineCitta.mid,control,Italy,cinecitta,Cine Citt\`a  [Am],3/4,Am,waltz,Italy
+mid/control/Italy__Ciribiribin_2_FG.mid,control,Italy,ciribiribin_2_fg,Ciribiribin   [F],3/4,F,,Italy
+mid/control/Italy__Ciribiribin_2_GA.mid,control,Italy,ciribiribin_2_ga,Ciribiribin   [G],3/4,G,,Italy
+mid/control/Italy__Ciribiribin_FG.mid,control,Italy,ciribiribin_fg,Ciribiribin   [F],3/4,F,,Italy
+mid/control/Italy__Ciribiribin_GA.mid,control,Italy,ciribiribin_ga,Ciribiribin   [G],3/4,G,,Italy
+mid/control/Italy__Core_nGrato.mid,control,Italy,core_ngrato,Core 'nGrato,2/4,C,,Italy
+mid/control/Italy__Core_n_Grato.mid,control,Italy,core_n_grato,Core' n Grato,C,C,,Italy
+mid/control/Italy__FuniculiFunicula.mid,control,Italy,funiculifunicula,Funicul\`i-Funicul\`a    [G],6/8,G,tarantella,Italy
+mid/control/Italy__GigaDiRoccaGrimalda.mid,control,Italy,gigadiroccagrimalda,Giga di Rocca Grimalda   [G],6/8,G,jig,Italy
+mid/control/Italy__GigaDiRoccaforteMondovi.mid,control,Italy,gigadiroccafortemondovi,Giga di Roccaforte Mondov\`i   [G],6/8,G,jig,Italy
+mid/control/Italy__GodfatherTheme.mid,control,Italy,godfathertheme,"""The Godfather"" Theme   [Am]",C,Am,,Italy
+mid/control/Italy__GodfatherWaltz.mid,control,Italy,godfatherwaltz,the Godfather Waltz   [Em],3/4,Em,waltz,Italy
+mid/control/Italy__LaDonnaEMobile.mid,control,Italy,ladonnaemobile,la Donna 'e Mobile    [F],3/4,F,"waltz, mazurka",Italy
+mid/control/Italy__LaTuaDanza.mid,control,Italy,latuadanza,L\`a Tua Danza S\`i Leggier\`a    [G],3/4,G,waltz,Italy
+mid/control/Italy__LaTuaDanza_GA.mid,control,Italy,latuadanza_ga,L\`a Tua Danza S\`i Leggier\`a    [G],3/4,G,waltz,Italy
+mid/control/Italy__LunaMezzoMare.mid,control,Italy,lunamezzomare,(C'\'e la) Luna Mezzo Mare   [G],6/8,G,jig,Italy
+mid/control/Italy__Mama.mid,control,Italy,mama,Mama    [C],C|,Cm,,Italy
+mid/control/Italy__MarciaReal.mid,control,Italy,marciareal,Marcia Reale,C,C,,Italy
+mid/control/Italy__Marechiare.mid,control,Italy,marechiare,Marechiare,2/4,Dm,,Italy
+mid/control/Italy__Mattinata_CD.mid,control,Italy,mattinata_cd,Mattinata   [C],6/8,C,waltz,Italy
+mid/control/Italy__Mattinata_DF.mid,control,Italy,mattinata_df,Mattinata   [D],6/8,D,waltz,Italy
+mid/control/Italy__Mattinata_FG.mid,control,Italy,mattinata_fg,Mattinata   [F],6/8,F,waltz,Italy
+"mid/control/Italy__Monferrina-GD,AE-32-2.mid",control,Italy,"monferrina-gd,ae-32-2","Monferrina   [G,D]",6/8,G,jig,Italy
+mid/control/Italy__NonDimenticar.mid,control,Italy,nondimenticar,Non Dimenticar,C,C,,Italy
+mid/control/Italy__NonSeiTu.mid,control,Italy,nonseitu,Non sei tu,3/4,C,waltz,Italy
+mid/control/Italy__NonSeiTu2.mid,control,Italy,nonseitu2,Non sei tu,3/4,C,waltz,Italy
+"mid/control/Italy__OMarenariello-D,E.mid",control,Italy,"omarenariello-d,e","O Marenariello   [Dm,D]",6/8,Dm,,Italy
+"mid/control/Italy__OMarenariello-G,A.mid",control,Italy,"omarenariello-g,a","O Marenariello   [Gm,G]",6/8,Gm,,Italy
+mid/control/Italy__OMarenariello.mid,control,Italy,omarenariello,"O Marenariello   [Gm,G]",6/8,Gm,,Italy
+"mid/control/Italy__OMaria_A,B.mid",control,Italy,"omaria_a,b","O Maria, Mari   [Am,A]",6/8,Am,waltz,Italy
+"mid/control/Italy__OMaria_C,D.mid",control,Italy,"omaria_c,d","O Maria, Mari   [Cm,C]",6/8,Cm,waltz,Italy
+"mid/control/Italy__OMaria_G,A.mid",control,Italy,"omaria_g,a","O Maria, Mari   [Gm,G]",6/8,Gm,waltz,Italy
+mid/control/Italy__OPaeseDoSole.mid,control,Italy,opaesedosole,'O PAESE D'`O SOLE,3/4,Gm,,Italy
+mid/control/Italy__OSoleMio_CD.mid,control,Italy,osolemio_cd,O Sole Mio  [C],4/4,C,,Italy
+mid/control/Italy__OSoleMio_GA.mid,control,Italy,osolemio_ga,O Sole Mio,4/4,G,,Italy
+mid/control/Italy__O_Maria.mid,control,Italy,o_maria,"O Maria, Mari   [Gm,G]",6/8,Gm,waltz,Italy
+mid/control/Italy__Pur_ti_miro_G.mid,control,Italy,pur_ti_miro,Pur ti miro,6/4,G,,Italy
+mid/control/Italy__QuadregliaNapoletana.mid,control,Italy,quadreglianapoletana,Quadreglia Napoletana,6/8,G,"jig, tarantella",Italy
+mid/control/Italy__QuadrigliaAmblas.mid,control,Italy,quadrigliaamblas,Quadriglia Amblas!,6/8,D,tarantella,Italy
+mid/control/Italy__QuandoTremondo1.mid,control,Italy,quandotremondo1,Quando Tremondo,3/4,D,waltz,Italy
+mid/control/Italy__QuandoTremondo2.mid,control,Italy,quandotremondo2,Quando Tremondo   [D],3/4,D,waltz,Italy
+mid/control/Italy__RaggioDiSole.mid,control,Italy,raggiodisole,R\`aggio di Sole,4/4,Dm,,Italy
+"mid/control/Italy__RaggioDiSole_Dm,Em-40-7W.mid",control,Italy,"raggiodisole_dm,em-40-7w",R\`aggio di Sole,4/4,Dm,,Italy
+mid/control/Italy__SantaLucia.mid,control,Italy,santalucia,Santa Lucia   [C],3/4,C,waltz,Italy
+mid/control/Italy__SpeakSoftlyLove.mid,control,Italy,speaksoftlylove,"""The Godfather"" Theme   [Am]",C,Am,,Italy
+mid/control/Italy__TarantellaDiMasaniello.mid,control,Italy,tarantelladimasaniello,Tarantella Di Masaniello  (Dm),6/8,Dm,"tarantella, jig",Italy
+mid/control/Italy__TarantellaDiPeppina.mid,control,Italy,tarantelladipeppina,Tarantella di Peppina,6/8,C,tarantella,Italy
+mid/control/Italy__TarantellaNapoletana.mid,control,Italy,tarantellanapoletana,"Tarantella Napoletana    [Am,C]",6/8,Am,tarantella,Italy
+mid/control/Italy__TarantellaSiciliana.mid,control,Italy,tarantellasiciliana,"Tarantella Siciliana [Dm,F]",6/8,Dm,tarantella,Italy
+mid/control/Italy__TiraLaCordicella.mid,control,Italy,tiralacordicella,Tira la Cordicella,6/8,F,tarantella,Italy
+mid/control/Italy__TornaASorrentoSong_GA.mid,control,Italy,tornaasorrentosong_ga,"Torna a Sorrento  [Gm,G]",3/4,Gm,waltz,Italy
+mid/control/Italy__TornaASorrento_AwB.mid,control,Italy,tornaasorrento_awb,"Torna a Sorrento  [Am,A]",3/4,Am,waltz,Italy
+mid/control/Italy__TornaASorrento_CD.mid,control,Italy,tornaasorrento_cd,"Torna a Sorrento  [Cm,C]",3/4,Cm,waltz,Italy
+mid/control/Italy__TornaASorrento_CDE.mid,control,Italy,tornaasorrento_cde,"Torna a Sorrento  [Cm,C]",3/4,Cm,waltz,Italy
+mid/control/Italy__TornaASorrento_DwE.mid,control,Italy,tornaasorrento_dwe,"Torna a Surriento  [Dm,D]",3/4,Dm,waltz,Italy
+mid/control/Italy__TornaASorrento_GA.mid,control,Italy,tornaasorrento_ga,"Torna a Sorrento  [Gm,G]",3/4,Gm,waltz,Italy
+mid/control/Italy__TornaASorrento_GwA.mid,control,Italy,tornaasorrento_gwa,"Torna a Sorrento  [Gm,G]",3/4,Gm,waltz,Italy
+mid/control/Italy__Toselli_Serenata.mid,control,Italy,toselli_serenata,Toselli Serenata,3/4,A,,Italy
+mid/control/Italy__TraVegliaESonno.mid,control,Italy,travegliaesonno,Tra veglia e sonno  [Gm/G],3/4,Gm,mazurka,Italy
+mid/control/Italy__TraVegliaESonno_GmAm.mid,control,Italy,travegliaesonno_gmam,Tra veglia e sonno  [Gm/G],3/4,Gm,mazurka,Italy
+mid/control/Italy__TuScendiDalleStelleSong.mid,control,Italy,tuscendidallestellesong,Tu Scendi Dalle Stelle    [G],6/8,G,,Italy
+mid/control/Italy__TuScendiDalleStelleTune.mid,control,Italy,tuscendidallestelletune,Tu Scendi Dalle Stelle,6/8,G,,Italy
+mid/control/Italy__Vesti_la_Giubba.mid,control,Italy,vesti_la_giubba,Vesti La Giubba,2/4,Am,,Italy
+"mid/control/Italy__VieniSulMar-C,D.mid",control,Italy,"vienisulmar-c,d",Vieni sul mar   [C],3/4,C,waltz,Italy
+"mid/control/Italy__VieniSulMar-F,G.mid",control,Italy,"vienisulmar-f,g",Vieni sul mar   [F],3/4,F,waltz,Italy
+mid/control/Italy__VieniSulMarSong.mid,control,Italy,vienisulmarsong,Vieni sul mar   [F],3/4,F,waltz,Italy
+mid/control/Italy__VieniSulMarTune.mid,control,Italy,vienisulmartune,Vieni sul mar  [C],3/4,C,waltz,Italy
+mid/control/Italy__Volare.mid,control,Italy,volare,Volare,C|,C,,Italy
+mid/control/Italy__YoureBreakingMyHeart.mid,control,Italy,yourebreakingmyheart,You're Breaking My Heart,6/8,D,,Italy
+mid/control/Italy__new_Italy.mid,control,Italy,new_italy,Ciribiribin   [G],3/4,G,,Italy
+mid/control/Scotland_AG__AGR06.mid,control,Scotland,agr06,Hull's Reel,4/4,E,reel,Scotland_AG
+mid/control/Scotland_B2A__MaryDouglas_D40.mid,control,Scotland,marydouglas,Miss Mary Douglas - ABABA,6/8,D,jig,Scotland_B2A
+mid/control/Scotland_Campbells_Are_Coming__132016_the_Campbells_are_Coming.mid,control,Scotland,132016_the_campbells_are_coming,the CAMPBELLS ARE COMING,6/8,G,Jig.,Scotland_Campbells_Are_Coming
+mid/control/Scotland_Campbells_Are_Coming__20182_Campbells_are_Coming.mid,control,Scotland,20182_campbells_are_coming,CAMPBELLS ARE COMING,6/8,G,,Scotland_Campbells_Are_Coming
+mid/control/Scotland_Campbells_Are_Coming__2410-Campbells_Are_Coming-AL.mid,control,Scotland,2410-campbells_are_coming-al,The Campbells Are Coming,6/8,Bb,Jig (nx32),Scotland_Campbells_Are_Coming
+mid/control/Scotland_Campbells_Are_Coming__2410_Campbells_Are_Coming_AL.mid,control,Scotland,2410_campbells_are_coming_al,The Campbells Are Coming,6/8,Bb,Jig (nx32),Scotland_Campbells_Are_Coming
+mid/control/Scotland_Campbells_Are_Coming__CampbellsAreComingJ.mid,control,Scotland,campbellsarecomingj,the Campbells are Coming,6/8,D,"jig, march",Scotland_Campbells_Are_Coming
+mid/control/Scotland_Campbells_Are_Coming__Campbells_Are_Coming-D-32-2.mid,control,Scotland,campbells_are_coming-d-32-2,the Campbells are Coming,6/8,D,"jig, march",Scotland_Campbells_Are_Coming
+mid/control/Scotland_Campbells_Are_Coming__Campbells_Are_Coming.mid,control,Scotland,campbells_are_coming,Campbells Are Coming,6/8,G t=8,,Scotland_Campbells_Are_Coming
+mid/control/Scotland_Campbells_Are_Coming__Campbells_Are_Coming_AL.mid,control,Scotland,campbells_are_coming_al,The Campbells Are Coming,6/8,Bb,Jig (nx32),Scotland_Campbells_Are_Coming
+mid/control/Scotland_Campbells_Are_Coming__Campbells_Are_Coming_Kerr-G-32-2.mid,control,Scotland,campbells_are_coming_kerr-g-32-2,,6/8,G,Jig,Scotland_Campbells_Are_Coming
+mid/control/Scotland_Campbells_Are_Coming__Campbells_Are_Coming_v2.mid,control,Scotland,campbells_are_coming_v2,Campbells Are Coming +,6/8,G,,Scotland_Campbells_Are_Coming
+mid/control/Scotland_Campbells_Are_Coming__Campbells_are_Coming-G-32-2.mid,control,Scotland,campbells_are_coming-g-32-2,The Campbells Are Coming,6/8,G,Jig,Scotland_Campbells_Are_Coming
+mid/control/Scotland_Campbells_Are_Coming__Campbells_are_Coming_1.mid,control,Scotland,campbells_are_coming_1,The Campbells are Coming,6/8,HP,,Scotland_Campbells_Are_Coming
+mid/control/Scotland_Campbells_Are_Coming__Campbells_are_Coming_2.mid,control,Scotland,campbells_are_coming_2,The Campbells are Coming,6/8,HP,,Scotland_Campbells_Are_Coming
+mid/control/Scotland_Campbells_Are_Coming__Campbells_are_Coming_The_1.mid,control,Scotland,campbells_are_coming_the_1,"Campbells are Coming, The",9/8,G,slip jig,Scotland_Campbells_Are_Coming
+"mid/control/Scotland_Cavers_of_Kirkcudbright__Cavers_of_Kirkcudbright-F-32-2,3.mid",control,Scotland,"cavers_of_kirkcudbright-f-32-2,3",Cavers of Kirkcudbright,6/8,F,jig,Scotland_Cavers_of_Kirkcudbright
+mid/control/Scotland_Cavers_of_Kirkcudbright__Cavers_of_Kirkcudbright-F-32-2.mid,control,Scotland,cavers_of_kirkcudbright-f-32-2,Cavers of Kirkcudbright,6/8,F,jig,Scotland_Cavers_of_Kirkcudbright
+mid/control/Scotland_Cavers_of_Kirkcudbright__Cavers_of_Kirkcudbright-F-32-3.mid,control,Scotland,cavers_of_kirkcudbright-f-32-3,Cavers of Kirkcudbright,6/8,F,jig,Scotland_Cavers_of_Kirkcudbright
+mid/control/Scotland_Cavers_of_Kirkcudbright__Cavers_of_Kirkcudbright-F-32-4.mid,control,Scotland,cavers_of_kirkcudbright-f-32-4,Cavers of Kirkcudbright,6/8,F,jig,Scotland_Cavers_of_Kirkcudbright
+mid/control/Scotland_Cavers_of_Kirkcudbright__Cavers_of_Kirkcudbright_2-F-32-2.mid,control,Scotland,cavers_of_kirkcudbright_2-f-32-2,Cavers of Kirkcudbright   [F]	% Condensed version,6/8,F,jig,Scotland_Cavers_of_Kirkcudbright
+mid/control/Scotland_Cavers_of_Kirkcudbright__Cavers_of_Kirkcudbright_MV-F-32-2.mid,control,Scotland,cavers_of_kirkcudbright_mv-f-32-2,Cavers of Kirkcudbright,6/8,F,jig,Scotland_Cavers_of_Kirkcudbright
+mid/control/Scotland_Cavers_of_Kirkcudbright__Cavers_of_Kirkcudbright_RJ-F-32-2.mid,control,Scotland,cavers_of_kirkcudbright_rj-f-32-2,Cavers of Kirkcudbright,6/8,F,jig,Scotland_Cavers_of_Kirkcudbright
+"mid/control/Scotland_Drummond_Castle__Drummond_Castle-Am,Em-32-4.mid",control,Scotland,"drummond_castle-am,em-32-4",Drummond Castle,6/8,Am,jig,Scotland_Drummond_Castle
+mid/control/Scotland_Drummond_Castle__Drummond_Castle-Am-32-2.mid,control,Scotland,drummond_castle-am-32-2,Drummond Castle,6/8,Am,jig,Scotland_Drummond_Castle
+mid/control/Scotland_Drummond_Castle__Drummond_Castle-Em-32-2.mid,control,Scotland,drummond_castle-em-32-2,Drummond Castle,6/8,Em,Jig,Scotland_Drummond_Castle
+mid/control/Scotland_Drummond_Castle__Drummond_Castle_1.mid,control,Scotland,drummond_castle_1,Drummond Castle,6/8,C,Jig,Scotland_Drummond_Castle
+mid/control/Scotland_Drunken_Piper__Drunken_Piper-Am-32-3.mid,control,Scotland,drunken_piper-am-32-3,the Drunken Piper,C|,ADor,,Scotland_Drunken_Piper
+mid/control/Scotland_Drunken_Piper__Drunken_Piper-Am-32-4.mid,control,Scotland,drunken_piper-am-32-4,the Drunken Piper,C|,ADor,,Scotland_Drunken_Piper
+mid/control/Scotland_Drunken_Piper__Drunken_Piper-Am-32-5.mid,control,Scotland,drunken_piper-am-32-5,the Drunken Piper,C|,ADor,,Scotland_Drunken_Piper
+mid/control/Scotland_Drunken_Piper__Drunken_Piper-Am-32-6.mid,control,Scotland,drunken_piper-am-32-6,the Drunken Piper,C|,ADor,,Scotland_Drunken_Piper
+mid/control/Scotland_Drunken_Piper__Drunken_Piper_AABBC-Am-40-4.mid,control,Scotland,drunken_piper_aabbc-am-40-4,the Drunken Piper,C|,ADor,,Scotland_Drunken_Piper
+mid/control/Scotland_Drunken_Piper__Drunken_Piper_ABABC-Am-40-4.mid,control,Scotland,drunken_piper_ababc-am-40-4,the Drunken Piper,C|,ADor,,Scotland_Drunken_Piper
+mid/control/Scotland_Heights_of_Cassino__Heights_of_Cassino-A-64-6.mid,control,Scotland,heights_of_cassino-a-64-6,the Heights of Cassino   [A],6/8,Amix,,Scotland_Heights_of_Cassino
+mid/control/Scotland_Heights_of_Cassino__Heights_of_Cassino-D-64-5.mid,control,Scotland,heights_of_cassino-d-64-5,the Heights Of Cassino   [D],6/8,Dmix,jig,Scotland_Heights_of_Cassino
+mid/control/Scotland_Heights_of_Cassino__Heights_of_Cassino_A.mid,control,Scotland,heights_of_cassino,the Heights of Cassino   [A],6/8,Amix,,Scotland_Heights_of_Cassino
+mid/control/Scotland_Heights_of_Cassino__Heights_of_Cassino_BSFC-D-64-5.mid,control,Scotland,heights_of_cassino_bsfc-d-64-5,the Heights Of Cassino   [D],6/8,Dmix,jig,Scotland_Heights_of_Cassino
+mid/control/Scotland_Heights_of_Cassino__Heights_of_Cassino_SS-D-64-9.mid,control,Scotland,heights_of_cassino_ss-d-64-9,the Heights Of Cassino   [D],6/8,Dmix,jig,Scotland_Heights_of_Cassino
+mid/control/Scotland_Union_Street_Session__Union_Street_Session-D-32-4.mid,control,Scotland,union_street_session-d-32-4,Union Street Session,4/4,D,reel,Scotland_Union_Street_Session
+mid/control/Scotland_Union_Street_Session__Union_Street_Session_2-D-32-4.mid,control,Scotland,union_street_session_2-d-32-4,Union Street Session,4/4,D,reel,Scotland_Union_Street_Session
+mid/control/Scotland__25thReel0.mid,control,Scotland,25threel0,the 25th Reel,C|,D,,Scotland
+mid/control/Scotland__AaldStorBackAgain.mid,control,Scotland,aaldstorbackagain,da Auld Stoer's Back Again,C|,G,reel,Scotland
+mid/control/Scotland__Afton_Water.mid,control,Scotland,afton_water,Afton Water,3/4,A,,Scotland
+mid/control/Scotland__AgnesWaltz.mid,control,Scotland,agneswaltz,Agnes Waltz,3/4,G,,Scotland
+mid/control/Scotland__AngusCambpell_LairdODrumblair.mid,control,Scotland,anguscambpell_lairdodrumblair,the Laird o' Drumblair,4/4,A,"strathspey, shottish",Scotland
+mid/control/Scotland__Archie_Patterson.mid,control,Scotland,archie_patterson,Archie Patterson   [D],C,D,strathspey,Scotland
+mid/control/Scotland__AreYeSleepingMaggie.mid,control,Scotland,areyesleepingmaggie,"Are Ye Sleeping, Maggie",C,Am,,Scotland
+mid/control/Scotland__Arran_Boat_Song.mid,control,Scotland,arran_boat_song,the Arran Boat Song,6/8,Edor,"air, waltz",Scotland
+mid/control/Scotland__AtholeBrose.mid,control,Scotland,atholebrose,Athole Brose  [D/Dm],4/4,D,strathspey,Scotland
+mid/control/Scotland__AuldRestingChair_BH.mid,control,Scotland,auldrestingchair_bh,Da Auld Resting Chair,4/4,G,Slow Air,Scotland
+mid/control/Scotland__BackOfTheChangeHouse.mid,control,Scotland,backofthechangehouse,Back of the Change House,4/4,D,,Scotland
+mid/control/Scotland__Baddeck_Gathering.mid,control,Scotland,baddeck_gathering,the Baddeck Gathering,6/8,D,"jig, march",Scotland
+mid/control/Scotland__BalkanHills.mid,control,Scotland,balkanhills,the Balkan Hills,2/4,D,"shottish, hornpipe or reel",Scotland
+mid/control/Scotland__Banks_of_Bonnie_Doon.mid,control,Scotland,banks_of_bonnie_doon,the Banks o' (Bonnie) Doon,3/4,G,waltz,Scotland
+mid/control/Scotland__Barren_Rocks_of_Aden_2-D-16-2.mid,control,Scotland,barren_rocks_of_aden_2-d-16-2,the Barren Rocks of Aden,C|,D,march,Scotland
+mid/control/Scotland__BattleOfTheSomme.mid,control,Scotland,battleofthesomme,the Battle of the Somme,9/8,D,march,Scotland
+mid/control/Scotland__Bert_Ferguson_jig-A-32-4.mid,control,Scotland,bert_ferguson_jig-a-32-4,Bert Ferguson    [A],6/8,A,jig,Scotland
+mid/control/Scotland__Bert_Ferguson_jig.mid,control,Scotland,bert_ferguson_jig,Bert Ferguson    [A],6/8,A,jig,Scotland
+mid/control/Scotland__Bert_Mackenzies_waltz.mid,control,Scotland,bert_mackenzies_waltz,Bert Mackenzie's waltz,3/4,D,waltz,Scotland
+mid/control/Scotland__Big_John_MacNeil.mid,control,Scotland,big_john_macneil,Big John McNeil,C|,A,,Scotland
+mid/control/Scotland__Big_John_MccNeil-A-32-4.mid,control,Scotland,big_john_mccneil-a-32-4,Big John McNeil,C|,A,,Scotland
+mid/control/Scotland__BlueBellPolka.mid,control,Scotland,bluebellpolka,Blue-Bell Polka,4/4,G,"shottish, hornpipe",Scotland
+mid/control/Scotland__BonnieLassOBonAccord.mid,control,Scotland,bonnielassobonaccord,The Bonnie Lass o' Bon Accord   [A],C,A,,Scotland
+mid/control/Scotland__BostonHospitality.mid,control,Scotland,bostonhospitality,,6/8,D,jig,Scotland
+mid/control/Scotland__BraesOfCastleGrant_A.mid,control,Scotland,braesofcastlegrant,the Braes of Castle Grant,C,A,strathspey,Scotland
+mid/control/Scotland__BraesOfTulliemet0.mid,control,Scotland,braesoftulliemet0,the Braes of Tulliemet [Am],4/4,Ador,strathspey,Scotland
+mid/control/Scotland__Braes_of_Tulliemet0.mid,control,Scotland,braes_of_tulliemet0,the Braes of Tulliemet [Am],4/4,Ador,strathspey,Scotland
+mid/control/Scotland__BridgeOfSighs.mid,control,Scotland,bridgeofsighs,Dr & Mrs Nedderman,C,G,strathspey,Scotland
+mid/control/Scotland__CalliopeHouse.mid,control,Scotland,calliopehouse,Calliope House   [E],6/8,E,jig,Scotland

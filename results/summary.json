@@ -1,0 +1,136 @@
+{
+ "style_model": {
+  "auc": 0.9101468903010732,
+  "n_balkan": 331,
+  "n_control": 522,
+  "top_features": [
+   [
+    "gap1",
+    0.734
+   ],
+   [
+    "iv-5",
+    0.731
+   ],
+   [
+    "iv>7",
+    -0.706
+   ],
+   [
+    "bar_repeat",
+    0.594
+   ],
+   [
+    "iv-1",
+    0.592
+   ],
+   [
+    "deg1",
+    0.555
+   ],
+   [
+    "notes_per_pulse",
+    -0.537
+   ],
+   [
+    "ioi4",
+    0.513
+   ],
+   [
+    "deg5",
+    0.497
+   ],
+   [
+    "iv+3",
+    -0.469
+   ],
+   [
+    "iv+5",
+    -0.42
+   ],
+   [
+    "ratio5",
+    -0.412
+   ]
+  ]
+ },
+ "bands": {
+  "ambitus": [
+   7.0,
+   22.0
+  ],
+  "mean_abs_iv": [
+   1.3846153846153846,
+   3.118230111427831
+  ],
+  "step_share": [
+   0.28801843317972353,
+   0.7606837606837606
+  ],
+  "unison_share": [
+   0.026122698552890823,
+   0.36864239951322525
+  ],
+  "leap_share": [
+   0.018480667688639072,
+   0.2777777777777778
+  ],
+  "notes_per_pulse": [
+   0.4753345773849729,
+   1.518389773922563
+  ],
+  "pc_entropy": [
+   2.062531003215092,
+   3.0876960662392507
+  ],
+  "bar_repeat": [
+   0.25,
+   0.8726851851851851
+  ]
+ },
+ "grouping_validation": {
+  "rachenitsa": {
+   "n": 11,
+   "grouping_top1": 1.0
+  },
+  "lesnoto": {
+   "n": 68,
+   "grouping_top1": 0.9264705882352942
+  },
+  "kopanitsa": {
+   "n": 10,
+   "grouping_top1": 0.9
+  },
+  "daichovo": {
+   "n": 2,
+   "grouping_top1": 0.5
+  },
+  "paidushko": {
+   "n": 6,
+   "grouping_top1": 0.5
+  },
+  "kolo": {
+   "n": 17,
+   "grouping_top1": 1.0
+  }
+ },
+ "similarity": {
+  "Random notes": 0.9764207081676147,
+  "Real tunes": 0.5618919303349355,
+  "West-European tunes": 0.4858901478481057,
+  "claude": 0.7090734654154689,
+  "Balkan corpus": 0.47643890293261515
+ },
+ "weights": {
+  "contract": 0.1,
+  "rhythm": 0.25,
+  "mode": 0.15,
+  "ensemble": 0.1,
+  "style": 0.25,
+  "plausible": 0.15
+ },
+ "n_refs": {
+  "balkan": 331,
+  "control": 522
+ }
+}

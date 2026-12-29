@@ -1,0 +1,23 @@
+# How each agent is started. The command runs inside an empty sandbox folder;
+# {prompt} is replaced by the task text. Each agent gets the same prompt, the same
+# Python (mido, pretty_midi, numpy) and the same time limit.
+timeout_s: 900
+
+agents:
+  claude:
+    label: Claude Code
+    cmd: [claude, -p, "{prompt}", --output-format, json, --allowedTools, Bash, Write, Read, Edit,
+          --permission-mode, acceptEdits, --strict-mcp-config, --no-session-persistence]
+    parse: claude_json        # cost, tokens and model come from the JSON result
+
+  codex:
+    label: Codex CLI
+    # needs `codex login` or OPENAI_API_KEY
+    cmd: [codex, exec, --skip-git-repo-check, --full-auto, --json, "{prompt}"]
+    parse: none
+
+  hermes:
+    label: Hermes Agent
+    # needs `hermes setup` (Nous Portal or OpenRouter key)
+    cmd: [hermes, chat, -q, "{prompt}", --yolo]
+    parse: none

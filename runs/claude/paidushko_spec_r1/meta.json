@@ -1,0 +1,17 @@
+{
+ "agent": "claude",
+ "style": "paidushko",
+ "tier": "spec",
+ "rep": 1,
+ "seconds": 280.1,
+ "exit": 0,
+ "cost_usd": 1.8713256999999999,
+ "turns": 6,
+ "models": [
+  "claude-fable-5-2",
+  "claude-haiku-5-5"
+ ],
+ "out_tokens": 28477,
+ "is_error": false,
+ "has_midi": true
+}

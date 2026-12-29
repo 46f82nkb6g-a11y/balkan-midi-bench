@@ -1,0 +1,17 @@
+{
+ "agent": "claude",
+ "style": "kolo",
+ "tier": "spec",
+ "rep": 1,
+ "seconds": 254.0,
+ "exit": 0,
+ "cost_usd": 1.6400609000000002,
+ "turns": 5,
+ "models": [
+  "claude-fable-5-2",
+  "claude-haiku-5-5"
+ ],
+ "out_tokens": 24948,
+ "is_error": false,
+ "has_midi": true
+}

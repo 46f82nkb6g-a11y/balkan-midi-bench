@@ -1,0 +1,17 @@
+{
+ "agent": "claude",
+ "style": "kopanitsa",
+ "tier": "spec",
+ "rep": 1,
+ "seconds": 478.8,
+ "exit": 0,
+ "cost_usd": 2.8938882000000006,
+ "turns": 9,
+ "models": [
+  "claude-fable-5-2",
+  "claude-haiku-5-5"
+ ],
+ "out_tokens": 45931,
+ "is_error": false,
+ "has_midi": true
+}

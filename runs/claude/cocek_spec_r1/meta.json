@@ -1,0 +1,17 @@
+{
+ "agent": "claude",
+ "style": "cocek",
+ "tier": "spec",
+ "rep": 1,
+ "seconds": 646.2,
+ "exit": 0,
+ "cost_usd": 3.7663965999999998,
+ "turns": 7,
+ "models": [
+  "claude-fable-5-2",
+  "claude-haiku-5-5"
+ ],
+ "out_tokens": 61926,
+ "is_error": false,
+ "has_midi": true
+}

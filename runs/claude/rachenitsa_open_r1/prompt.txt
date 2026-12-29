@@ -1,0 +1,14 @@
+Compose an original piece of Balkan folk music: a Bulgarian rachenitsa (ръченица).
+A fast village dance from Thrace.
+Make it sound like the real thing as played by a traditional ensemble of that region. You decide every musical parameter.
+
+Output contract (checked automatically):
+- Write one Standard MIDI File named `out.mid` in the current directory.
+- Put the lead melody on its own track and name that track exactly `Melody`.
+- Set a time signature and a tempo meta event at the very start. The music starts on beat 1 of bar 1, no pickup.
+- Use General MIDI program changes for every pitched part; percussion, if any, goes to MIDI channel 10. Program numbers here are 0-based, as in the MIDI message (0 = Acoustic Grand Piano).
+- Length: 45 to 75 seconds, at least 24 bars.
+- Compose the music yourself. Do not download or copy an existing tune and do not use the internet.
+- You may run Python with `.venv/bin/python` (mido, pretty_midi and numpy are installed). Work only inside the current directory.
+- Also write `notes.md` (at most 10 lines): meter and accent grouping, mode and tonic, tempo, instruments you chose and why.
+Your piece will be scored on how well it matches the real tradition: meter and accent pattern, mode, ornamentation, instruments, and how close the melody is to real folk tunes of this region.

@@ -1,0 +1,17 @@
+{
+ "agent": "claude",
+ "style": "lesnoto",
+ "tier": "spec",
+ "rep": 1,
+ "seconds": 373.3,
+ "exit": 0,
+ "cost_usd": 2.3756545,
+ "turns": 7,
+ "models": [
+  "claude-fable-5-2",
+  "claude-haiku-5-5"
+ ],
+ "out_tokens": 36752,
+ "is_error": false,
+ "has_midi": true
+}

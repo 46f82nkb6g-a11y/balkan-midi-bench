@@ -1,0 +1,18 @@
+{
+ "agent": "claude",
+ "style": "sevdalinka",
+ "tier": "spec",
+ "rep": 2,
+ "seconds": 872.1,
+ "exit": 1,
+ "cost_usd": 3.5058944000000003,
+ "turns": 2,
+ "models": [
+  "claude-fable-5-2",
+  "claude-haiku-5-5"
+ ],
+ "out_tokens": 82514,
+ "is_error": true,
+ "has_midi": false,
+ "infra_error": "account usage limit hit mid-run"
+}

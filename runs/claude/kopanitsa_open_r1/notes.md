@@ -1,0 +1,10 @@
+- **Piece**: original kopanitsa / gankino horo, 48 bars (four 4-bar strains, each repeated: AA BB CC DD AA BB), 66 s.
+- **Meter**: 11/16 grouped 2+2+3+2+2 (quick-quick-SLOW-quick-quick); heaviest accent on beat 1, second accent on the slow third beat.
+- **Mode / tonic**: A hijaz (A Bb C# D E F G) with subtonic G below; every strain cadences on A over an A drone, with brief Dm / Gm colour.
+- **Tempo**: quarter = 120 in the MIDI (sixteenth = 480/min, one bar = 1.375 s), a brisk Shope dance pace.
+- **Melody** (track `Melody`, GM 109 Bag pipe = gaida): narrow-range stepwise motifs, running sixteenths, slow beat mostly split 2+1.
+- **Ornamentation**: written-out gaida-style upper mordents on the slow beat, quick upper grace notes, high "thumb-hole" cuts between repeated notes, short trill on cadence tonics.
+- **Gadulka** (GM 110 Fiddle) and **kaval** (GM 73 Flute, tacet at first, an octave up in the C strain and at the end) double the tune heterophonically with their own ornaments.
+- **Tambura** (GM 25 steel-string guitar): bass on beat 1 and the slow beat, strums on the quick beats; **gaida drone** (GM 109) holds low A.
+- **Tupan** (channel 10): heavy beater (36) on beat 1 and the slow beat, thin switch (37) on the quick beats, small fill at each phrase end.
+- Instruments are the Shope bitov ensemble: gaida, kaval, gadulka, tambura, tupan; no bass or harmony instruments beyond that.

@@ -1,0 +1,17 @@
+{
+ "agent": "claude",
+ "style": "sevdalinka",
+ "tier": "open",
+ "rep": 1,
+ "seconds": 682.9,
+ "exit": 0,
+ "cost_usd": 4.203947899999999,
+ "turns": 7,
+ "models": [
+  "claude-fable-5-2",
+  "claude-haiku-5-5"
+ ],
+ "out_tokens": 69087,
+ "is_error": false,
+ "has_midi": true
+}

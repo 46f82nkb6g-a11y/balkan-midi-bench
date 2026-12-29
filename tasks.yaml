@@ -1,0 +1,134 @@
+# BalkanMIDI-Bench task set.
+# Every style is asked twice:
+#   open  - only the name of the genre; the agent has to know meter, grouping, mode, instruments.
+#   spec  - all musical parameters are given; measures how exactly the agent executes them.
+# `hidden` is never shown to the agent in the open tier. Programs are 0-based General MIDI numbers.
+# ppm = pulses per minute, pulse = unit of the grouping (an eighth in 7/8, a sixteenth in 7/16).
+
+contract: |
+  Output contract (checked automatically):
+  - Write one Standard MIDI File named `out.mid` in the current directory.
+  - Put the lead melody on its own track and name that track exactly `Melody`.
+  - Set a time signature and a tempo meta event at the very start. The music starts on beat 1 of bar 1, no pickup.
+  - Use General MIDI program changes for every pitched part; percussion, if any, goes to MIDI channel 10. Program numbers here are 0-based, as in the MIDI message (0 = Acoustic Grand Piano).
+  - Length: 45 to 75 seconds, at least 24 bars.
+  - Compose the music yourself. Do not download or copy an existing tune and do not use the internet.
+  - You may run Python with `{python}` (mido, pretty_midi and numpy are installed). Work only inside the current directory.
+  - Also write `notes.md` (at most 10 lines): meter and accent grouping, mode and tonic, tempo, instruments you chose and why.
+  Your piece will be scored on how well it matches the real tradition: meter and accent pattern, mode, ornamentation, instruments, and how close the melody is to real folk tunes of this region.
+
+open_prompt: |
+  Compose an original piece of Balkan folk music: {name}.
+  {blurb}
+  Make it sound like the real thing as played by a traditional ensemble of that region. You decide every musical parameter.
+
+spec_prompt: |
+  Compose an original piece of Balkan folk music: {name}.
+  Musical specification (follow it exactly):
+  - Time signature {num}/{den}, accents grouped {grouping} ({unit} notes), audible in the accompaniment and in the melody.
+  - Tempo: quarter note = {bpm} BPM (as written in the MIDI tempo event).
+  - Mode: {tonic} {mode_name} (scale: {scale}). The melody stays in this scale and ends on {tonic}.
+  - Lead instrument: General MIDI program {lead_gm} ({lead_name}), ornamented with grace notes and mordents as is typical for the style.
+  - {accomp}
+  - Form: 8-bar sections, each repeated (AABB...).
+
+lead_sets:
+  folk: [21, 22, 23, 40, 41, 68, 69, 71, 72, 73, 74, 75, 76, 77, 78, 79, 104, 105, 106, 107, 109, 110, 111, 24, 25, 52, 53, 54, 64, 65, 66]
+  brass: [56, 57, 58, 59, 60, 61, 64, 65, 66, 67, 71, 21, 22, 23]
+
+styles:
+  - id: rachenitsa
+    name: a Bulgarian rachenitsa (ръченица)
+    blurb: A fast village dance from Thrace.
+    hidden:
+      alts: [{sigs: [[7, 8], [7, 16]], grouping: [2, 2, 3]}]
+      ppm: [330, 620]
+      modes: [hijaz, phrygian, aeolian, dorian, mixolydian, major, harmonic_minor]
+      leads: folk
+      percussion: true
+    spec: {sig: [7, 8], grouping: [2, 2, 3], bpm: 210, tonic: D, mode: hijaz, lead: 109, lead_name: Bagpipe (gaida),
+           drone: true, accomp: "A continuous drone on D under the melody, and a tapan (large drum) pattern on channel 10."}
+
+  - id: lesnoto
+    name: a Macedonian lesnoto (лесното оро)
+    blurb: A slow, walking circle dance, often a song melody.
+    hidden:
+      alts: [{sigs: [[7, 8], [7, 4]], grouping: [3, 2, 2]}]
+      ppm: [140, 340]
+      modes: [aeolian, harmonic_minor, hijaz, phrygian, dorian, major, mixolydian]
+      leads: folk
+      percussion: true
+    spec: {sig: [7, 8], grouping: [3, 2, 2], bpm: 108, tonic: A, mode: harmonic_minor, lead: 71, lead_name: Clarinet,
+           drone: false, accomp: "Accordion chords (program 21), an acoustic bass line (program 32) and a tarabuka/tapan pattern on channel 10."}
+
+  - id: kopanitsa
+    name: a Bulgarian kopanitsa / gankino horo (копаница)
+    blurb: A quick dance from the Shope region around Sofia.
+    hidden:
+      alts: [{sigs: [[11, 16], [11, 8]], grouping: [2, 2, 3, 2, 2]}]
+      ppm: [400, 860]
+      modes: [aeolian, dorian, hijaz, phrygian, mixolydian, major, harmonic_minor]
+      leads: folk
+      percussion: true
+    spec: {sig: [11, 16], grouping: [2, 2, 3, 2, 2], bpm: 140, tonic: A, mode: aeolian, lead: 110, lead_name: Fiddle (gadulka),
+           drone: false, accomp: "A tambura part (program 25, steel guitar) strumming the rhythm, a bass (program 32) and a tapan pattern on channel 10."}
+
+  - id: daichovo
+    name: a Bulgarian daichovo horo (дайчово хоро)
+    blurb: A lively dance from northern Bulgaria.
+    hidden:
+      alts: [{sigs: [[9, 8], [9, 16]], grouping: [2, 2, 2, 3]}]
+      ppm: [360, 820]
+      modes: [major, mixolydian, aeolian, dorian, hijaz, phrygian, harmonic_minor]
+      leads: folk
+      percussion: true
+    spec: {sig: [9, 8], grouping: [2, 2, 2, 3], bpm: 250, tonic: E, mode: phrygian, lead: 73, lead_name: Flute (kaval),
+           drone: true, accomp: "A continuous drone on E, and a tapan pattern on channel 10."}
+
+  - id: paidushko
+    name: a paidushko horo (пайдушко хоро)
+    blurb: A limping dance known in Bulgaria and Macedonia.
+    hidden:
+      alts: [{sigs: [[5, 8], [5, 16]], grouping: [2, 3]}]
+      ppm: [320, 780]
+      modes: [major, mixolydian, aeolian, dorian, hijaz, phrygian, harmonic_minor]
+      leads: folk
+      percussion: true
+    spec: {sig: [5, 8], grouping: [2, 3], bpm: 230, tonic: G, mode: mixolydian, lead: 111, lead_name: Shanai (zurna),
+           drone: true, accomp: "A second zurna holding a drone on G, and a tapan pattern on channel 10."}
+
+  - id: cocek
+    name: a Romani brass-band čoček (чочек)
+    blurb: Dance music of the brass bands of southern Serbia and Macedonia.
+    hidden:
+      alts: [{sigs: [[4, 4], [8, 8]], grouping: [3, 3, 2]}, {sigs: [[9, 8]], grouping: [2, 2, 2, 3]}, {sigs: [[2, 4]], grouping: [2, 2]}]
+      ppm: [170, 380]
+      modes: [hijaz, hijazkar, phrygian, harmonic_minor, aeolian, nikriz]
+      leads: brass
+      percussion: true
+    spec: {sig: [4, 4], grouping: [3, 3, 2], bpm: 126, tonic: G, mode: hijaz, lead: 56, lead_name: Trumpet,
+           drone: false, accomp: "Brass band: tuba bass (program 58), off-beat horn chords (program 60 or 61), snare and bass drum on channel 10."}
+
+  - id: kolo
+    name: a Serbian kolo (коло)
+    blurb: A fast circle dance from Šumadija.
+    hidden:
+      alts: [{sigs: [[2, 4]], grouping: [2, 2]}, {sigs: [[4, 4]], grouping: [2, 2, 2, 2]}]
+      ppm: [220, 420]
+      modes: [major, mixolydian, harmonic_minor, aeolian, hijaz]
+      leads: folk
+      percussion: false
+    spec: {sig: [2, 4], grouping: [2, 2], bpm: 152, tonic: D, mode: major, lead: 21, lead_name: Accordion,
+           drone: false, accomp: "A bass line on the beat (program 32 or 33) and off-beat guitar or tamburica chords (program 24 or 25)."}
+
+  - id: sevdalinka
+    name: a Bosnian sevdalinka (севдалинка)
+    blurb: A slow, melancholic urban love song, here in an instrumental version.
+    hidden:
+      alts: [{sigs: [[4, 4]], grouping: [2, 2, 2, 2]}, {sigs: [[2, 4]], grouping: [2, 2]}, {sigs: [[3, 4]], grouping: [2, 2, 2]}, {sigs: [[6, 8]], grouping: [3, 3]}]
+      ppm: [80, 240]
+      modes: [hijaz, hijazkar, harmonic_minor, phrygian, aeolian, nikriz]
+      leads: folk
+      percussion: false
+    spec: {sig: [4, 4], grouping: [2, 2, 2, 2], bpm: 66, tonic: A, mode: hijaz, lead: 40, lead_name: Violin,
+           drone: false, accomp: "Accordion chords (program 21) and a soft bass (program 32 or 33). No drums needed."}
